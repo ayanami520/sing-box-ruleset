@@ -7,7 +7,7 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 0 | 181303 | 25039 | 12241 | 220 | 12578 | +67 / -1 |
+| `ads` | 8 | 0 | 181303 | 25039 | 12241 | 220 | 12578 | = 无变化 |
 | `ai` | 1 | 0 | 2376 | 220 | 0 | 0 | 220 | = 无变化 |
 | `direct-domain` | 14 | 0 | 44381 | 10616 | 459 | 2758 | 7399 | = 无变化 |
 | `direct-ip` | 1 | 0 | 34259 | 8101 | 0 | 0 | 8101 | = 无变化 |
@@ -58,7 +58,7 @@
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 25039 / 12798 / 12578 |
 | 删除: 上游重复 / 被覆盖 | 12241 / 220 |
 | 匹配器 | domain=137, domain_suffix=12394, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | +67 / -1 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -75,27 +75,6 @@
 | `BanProgramAD.srs` | 7940 B | 1008 |
 
 </details>
-
-与上次相比 **移除 1 条**（前 10 条，完整见明细文件）：
-
-```
-domain_suffix	sysdig.com
-```
-
-与上次相比 **新增 67 条**（前 10 条）：
-
-```
-domain_suffix	0jbyj9d2l.com
-domain_suffix	2nli0zswf.com
-domain_suffix	3twgodwqu.com
-domain_suffix	49ivw88hj9.com
-domain_suffix	4eyn3s9wj.com
-domain_suffix	4hg1oddm34.com
-domain_suffix	4rlqjv5c5.com
-domain_suffix	4vzi54g47.com
-domain_suffix	533upqfg6.com
-domain_suffix	59j22m33n.com
-```
 
 ### ai
 
