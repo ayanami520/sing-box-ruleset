@@ -583,6 +583,7 @@ covered	domain	tos-cn-shanghai.volces.com	volces.com
 covered	domain	trts.baishancdnx.cn	cn
 covered	domain	uplaypc-s-ubisoft.cdn.ubionline.com.cn	cn
 covered	domain	v6test.ipgg.cn	cn
+covered	domain	whois.pconline.com.cn	cn
 covered	domain	wlog.kuaishou.com	kuaishou.com
 covered	domain	www.entrust.cn	cn
 covered	domain	ykimg.alicdn.com	alicdn.com
@@ -2004,5 +2005,4 @@ covered	domain_suffix	jsctyiptv.cn	cn
 covered	domain_suffix	jsfund.cn	cn
 covered	domain_suffix	jsterp.cn	cn
 covered	domain_suffix	jsurvey.cn	cn
-covered	domain_suffix	jtexpress.cn	cn
 # ... 已截断: 共 3189 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
