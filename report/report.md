@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|---|---|
 | `ads` | 8 | 0 | 181303 | 25039 | 12241 | 220 | 12578 | = 无变化 |
 | `ai` | 1 | 0 | 2376 | 220 | 0 | 0 | 220 | = 无变化 |
-| `direct-domain` | 14 | 0 | 44381 | 10616 | 459 | 2758 | 7399 | = 无变化 |
+| `direct-domain` | 14 | 0 | 44624 | 10701 | 459 | 2783 | 7459 | +62 / -2 |
 | `direct-ip` | 1 | 0 | 34259 | 8101 | 0 | 0 | 8101 | = 无变化 |
 | `google` | 1 | 0 | 7099 | 941 | 0 | 78 | 863 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -29,7 +29,7 @@
 |---|---|---|---|---|---|---|---|
 | `ads` | 137 | 12394 | 24 | 1 | 22 | 0 | ✅ |
 | `ai` | 37 | 182 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 919 | 6471 | 0 | 9 | 0 | 0 | ✅ |
+| `direct-domain` | 919 | 6531 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8101 | 0 | ✅ |
 | `google` | 31 | 830 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
@@ -101,18 +101,18 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 14 / 0 |
-| 产物 | `dist/direct-domain.srs` — 44381 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10616 / 10157 / 7399 |
-| 删除: 上游重复 / 被覆盖 | 459 / 2758 |
-| 匹配器 | domain=919, domain_suffix=6471, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 产物 | `dist/direct-domain.srs` — 44624 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10701 / 10242 / 7459 |
+| 删除: 上游重复 / 被覆盖 | 459 / 2783 |
+| 匹配器 | domain=919, domain_suffix=6531, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +62 / -2 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 60359 B | 9564 |
+| `geosite-cn.srs` | 60741 B | 9649 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `geosite-115.srs` | 172 B | 14 |
@@ -128,6 +128,28 @@
 | `singbox.json` | 19907 B | 454 |
 
 </details>
+
+与上次相比 **移除 2 条**（前 10 条，完整见明细文件）：
+
+```
+domain_suffix	123juzi.com
+domain_suffix	123juzi.net
+```
+
+与上次相比 **新增 62 条**（前 10 条）：
+
+```
+domain_suffix	360dlcdn.com
+domain_suffix	360shuke.com
+domain_suffix	53inside.com
+domain_suffix	53zaixian.com
+domain_suffix	7road.com
+domain_suffix	95ykf.com
+domain_suffix	baoxuexiedu.com
+domain_suffix	casarte.com
+domain_suffix	chanpay.com
+domain_suffix	chatterflycdn.com
+```
 
 ### direct-ip
 

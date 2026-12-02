@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3189 行 (dup=431, covered=2758); 提交版上限 2000 行
+# 本次共 3214 行 (dup=431, covered=2783); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -621,6 +621,7 @@ covered	domain_suffix	26r9y.cn	cn
 covered	domain_suffix	2gkjr.cn	cn
 covered	domain_suffix	3.cn	cn
 covered	domain_suffix	300.cn	cn
+covered	domain_suffix	315jiage.cn	cn
 covered	domain_suffix	360-api.cn	cn
 covered	domain_suffix	360-g.cn	cn
 covered	domain_suffix	360.cn	cn
@@ -978,6 +979,7 @@ covered	domain_suffix	bandao.cn	cn
 covered	domain_suffix	bankcomm.cn	cn
 covered	domain_suffix	bankofbeijing.com.cn	cn
 covered	domain_suffix	baobaoaichi.cn	cn
+covered	domain_suffix	baoxuexi.cn	cn
 covered	domain_suffix	base.api.my7v.com	my7v.com
 covered	domain_suffix	bbdc.cn	cn
 covered	domain_suffix	bbtnews.com.cn	cn
@@ -1112,6 +1114,7 @@ covered	domain_suffix	ccreports.com.cn	cn
 covered	domain_suffix	ccs.umeng.com	umeng.com
 covered	domain_suffix	ccspeed.cn	cn
 covered	domain_suffix	cctv.cn	cn
+covered	domain_suffix	cctv.com.cn	cn
 covered	domain_suffix	cctvlib.cn	cn
 covered	domain_suffix	cctvlib.com.cn	cn
 covered	domain_suffix	cctvlibrary.cn	cn
@@ -1199,6 +1202,8 @@ covered	domain_suffix	cgigc.com.cn	cn
 covered	domain_suffix	chatdrama.cn	cn
 covered	domain_suffix	chatglm.cn	cn
 covered	domain_suffix	chatqidian.cn	cn
+covered	domain_suffix	chatterfly.cn	cn
+covered	domain_suffix	chatterfly.tencent.com	tencent.com
 covered	domain_suffix	chattext.cn	cn
 covered	domain_suffix	chatyuewen.cn	cn
 covered	domain_suffix	chdi.com.cn	cn
@@ -1277,6 +1282,7 @@ covered	domain_suffix	cmbimg.cn	cn
 covered	domain_suffix	cmbt.cn	cn
 covered	domain_suffix	cmburl.cn	cn
 covered	domain_suffix	cmcc-cs.cn	cn
+covered	domain_suffix	cmecloud.cn	cn
 covered	domain_suffix	cmft.com.cn	cn
 covered	domain_suffix	cmfunds.cn	cn
 covered	domain_suffix	cmicrwx.cn	cn
@@ -1334,6 +1340,7 @@ covered	domain_suffix	crashlytics.163.com	163.com
 covered	domain_suffix	cravatar.cn	cn
 covered	domain_suffix	cri.cn	cn
 covered	domain_suffix	cs.com.cn	cn
+covered	domain_suffix	csair.cn	cn
 covered	domain_suffix	csco.com.cn	cn
 covered	domain_suffix	csdl.ac.cn	cn
 covered	domain_suffix	csdn.net.cn	cn
@@ -1405,6 +1412,7 @@ covered	domain_suffix	datacon.org.cn	cn
 covered	domain_suffix	datasea.cn	cn
 covered	domain_suffix	datayi.cn	cn
 covered	domain_suffix	daton.com.cn	cn
+covered	domain_suffix	dayi.org.cn	cn
 covered	domain_suffix	daytx.cn	cn
 covered	domain_suffix	dbankcdn.cn	cn
 covered	domain_suffix	dbankcloud.cn	cn
@@ -1537,6 +1545,7 @@ covered	domain_suffix	ecma.bdimg.com	bdimg.com
 covered	domain_suffix	ecmb.bdimg.com	bdimg.com
 covered	domain_suffix	ecmc.bdimg.com	bdimg.com
 covered	domain_suffix	ecns.cn	cn
+covered	domain_suffix	ecpan.cn	cn
 covered	domain_suffix	ecsg.com.cn	cn
 covered	domain_suffix	ectencent.cn	cn
 covered	domain_suffix	ectencent.com.cn	cn
@@ -1816,6 +1825,7 @@ covered	domain_suffix	httpsdns.baidu.com	baidu.com
 covered	domain_suffix	huaan.com.cn	cn
 covered	domain_suffix	huafeng-accuweather.cn	cn
 covered	domain_suffix	huajinsc.cn	cn
+covered	domain_suffix	hualingdq.com.cn	cn
 covered	domain_suffix	huanqiucdn.cn	cn
 covered	domain_suffix	huasheng.cn	cn
 covered	domain_suffix	huawei.cn	cn
@@ -1995,14 +2005,4 @@ covered	domain_suffix	jlceda.cn	cn
 covered	domain_suffix	jlcgroup.cn	cn
 covered	domain_suffix	jnt-express.com.cn	cn
 covered	domain_suffix	jokecommunity.cn	cn
-covered	domain_suffix	jomocdn.cn	cn
-covered	domain_suffix	jomodns.cn	cn
-covered	domain_suffix	jpush.cn	cn
-covered	domain_suffix	jrj.com.cn	cn
-covered	domain_suffix	jrjimg.cn	cn
-covered	domain_suffix	jrzk.net.cn	cn
-covered	domain_suffix	jsctyiptv.cn	cn
-covered	domain_suffix	jsfund.cn	cn
-covered	domain_suffix	jsterp.cn	cn
-covered	domain_suffix	jsurvey.cn	cn
-# ... 已截断: 共 3189 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+# ... 已截断: 共 3214 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
