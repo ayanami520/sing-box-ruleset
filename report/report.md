@@ -8,8 +8,8 @@
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
 | `ads` | 8 | 0 | 181303 | 25039 | 12241 | 220 | 12578 | = 无变化 |
-| `ai` | 1 | 0 | 2376 | 220 | 0 | 0 | 220 | = 无变化 |
-| `direct-domain` | 14 | 0 | 44624 | 10701 | 459 | 2783 | 7459 | +62 / -2 |
+| `ai` | 1 | 0 | 2427 | 224 | 0 | 0 | 224 | +4 / -0 |
+| `direct-domain` | 14 | 0 | 44703 | 10715 | 462 | 2785 | 7468 | +9 / -0 |
 | `direct-ip` | 1 | 0 | 34259 | 8101 | 0 | 0 | 8101 | = 无变化 |
 | `google` | 1 | 0 | 7099 | 941 | 0 | 78 | 863 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -28,8 +28,8 @@
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
 | `ads` | 137 | 12394 | 24 | 1 | 22 | 0 | ✅ |
-| `ai` | 37 | 182 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 919 | 6531 | 0 | 9 | 0 | 0 | ✅ |
+| `ai` | 37 | 186 | 0 | 1 | 0 | 0 | ✅ |
+| `direct-domain` | 919 | 6540 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8101 | 0 | ✅ |
 | `google` | 31 | 830 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
@@ -81,43 +81,52 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 1 / 0 |
-| 产物 | `dist/ai.srs` — 2376 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 220 / 220 / 220 |
+| 产物 | `dist/ai.srs` — 2427 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 224 / 224 / 224 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
-| 匹配器 | domain=37, domain_suffix=182, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 匹配器 | domain=37, domain_suffix=186, domain_keyword=0, domain_regex=1, ip_cidr=0 |
+| 与上次提交对比 | +4 / -0 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-category-ai-!cn.srs` | 2371 B | 220 |
+| `geosite-category-ai-!cn.srs` | 2424 B | 224 |
 
 </details>
+
+与上次相比 **新增 4 条**（前 10 条）：
+
+```
+domain_suffix	ai.meta.com
+domain_suffix	aidemos.meta.com
+domain_suffix	llama.com
+domain_suffix	vibes.ai
+```
 
 ### direct-domain
 
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 14 / 0 |
-| 产物 | `dist/direct-domain.srs` — 44624 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10701 / 10242 / 7459 |
-| 删除: 上游重复 / 被覆盖 | 459 / 2783 |
-| 匹配器 | domain=919, domain_suffix=6531, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +62 / -2 |
+| 产物 | `dist/direct-domain.srs` — 44703 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10715 / 10253 / 7468 |
+| 删除: 上游重复 / 被覆盖 | 462 / 2785 |
+| 匹配器 | domain=919, domain_suffix=6540, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +9 / -0 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 60741 B | 9649 |
+| `geosite-cn.srs` | 60902 B | 9660 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `geosite-115.srs` | 172 B | 14 |
 | `geosite-category-netdisk-cn.srs` | 770 B | 91 |
-| `geosite-category-social-media-cn.srs` | 518 B | 54 |
+| `geosite-category-social-media-cn.srs` | 541 B | 57 |
 | `geosite-category-speedtest@cn.srs` | 246 B | 18 |
 | `apple-cn.srs` | 1306 B | 165 |
 | `apple-music@cn.srs` | 115 B | 7 |
@@ -129,26 +138,18 @@
 
 </details>
 
-与上次相比 **移除 2 条**（前 10 条，完整见明细文件）：
+与上次相比 **新增 9 条**（前 10 条）：
 
 ```
-domain_suffix	123juzi.com
-domain_suffix	123juzi.net
-```
-
-与上次相比 **新增 62 条**（前 10 条）：
-
-```
-domain_suffix	360dlcdn.com
-domain_suffix	360shuke.com
-domain_suffix	53inside.com
-domain_suffix	53zaixian.com
-domain_suffix	7road.com
-domain_suffix	95ykf.com
-domain_suffix	baoxuexiedu.com
-domain_suffix	casarte.com
-domain_suffix	chanpay.com
-domain_suffix	chatterflycdn.com
+domain_suffix	bjsubway.com
+domain_suffix	gdpass.com
+domain_suffix	gzmtr.cc
+domain_suffix	gzmtr.com
+domain_suffix	gzmtrticket.com
+domain_suffix	lingnanpass.com
+domain_suffix	shenzhenmc.com
+domain_suffix	szmc.net
+domain_suffix	yoyoticket.com
 ```
 
 ### direct-ip
