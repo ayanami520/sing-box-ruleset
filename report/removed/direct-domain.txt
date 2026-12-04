@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3219 行 (dup=434, covered=2785); 提交版上限 2000 行
+# 本次共 3230 行 (dup=434, covered=2796); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -1399,6 +1399,7 @@ covered	domain_suffix	cww.net.cn	cn
 covered	domain_suffix	cxzx10086.cn	cn
 covered	domain_suffix	cyber-bay.cn	cn
 covered	domain_suffix	cyber-bay.com.cn	cn
+covered	domain_suffix	cyctapp.cn	cn
 covered	domain_suffix	cytxl.com.cn	cn
 covered	domain_suffix	cyzone.cn	cn
 covered	domain_suffix	cza84.cn	cn
@@ -1487,6 +1488,7 @@ covered	domain_suffix	dnsv1.com.cn	cn
 covered	domain_suffix	doctoryou.cn	cn
 covered	domain_suffix	doh.iqiyi.com	iqiyi.com
 covered	domain_suffix	doh.ptqy.gitv.tv	gitv.tv
+covered	domain_suffix	dongguantong.com.cn	cn
 covered	domain_suffix	dota2.com.cn	cn
 covered	domain_suffix	dota2.wmsj.cn	cn
 covered	domain_suffix	dothework.cn	cn
@@ -1731,6 +1733,7 @@ covered	domain_suffix	gyzq.com.cn	cn
 covered	domain_suffix	gzctyiptv.cn	cn
 covered	domain_suffix	gzmtr.cn	cn
 covered	domain_suffix	gzurl.cn	cn
+covered	domain_suffix	gzyctyxgs.cn	cn
 covered	domain_suffix	h-adashx.ut.ele.me	ele.me
 covered	domain_suffix	h-adashx.ut.taobao.com	taobao.com
 covered	domain_suffix	h-adashx.ut.youku.com	youku.com
@@ -1877,6 +1880,8 @@ covered	domain_suffix	hycdn.cn	cn
 covered	domain_suffix	hypergryph.cn	cn
 covered	domain_suffix	hypergryph.com.cn	cn
 covered	domain_suffix	hytung.cn	cn
+covered	domain_suffix	hzmetro.cn	cn
+covered	domain_suffix	hzmetro.com.cn	cn
 covered	domain_suffix	i.snssdk.com	snssdk.com
 covered	domain_suffix	i2oo.cn	cn
 covered	domain_suffix	i4.cn	cn
@@ -2000,9 +2005,4 @@ covered	domain_suffix	jiemian.com.cn	cn
 covered	domain_suffix	jiguang.cn	cn
 covered	domain_suffix	jinantimes.com.cn	cn
 covered	domain_suffix	jingdonghealth.cn	cn
-covered	domain_suffix	jingjiribao.cn	cn
-covered	domain_suffix	jinjianghotels.com.cn	cn
-covered	domain_suffix	jisilu.cn	cn
-covered	domain_suffix	jjrbs.cn	cn
-covered	domain_suffix	jlc-3dp.cn	cn
-# ... 已截断: 共 3219 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+# ... 已截断: 共 3230 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
