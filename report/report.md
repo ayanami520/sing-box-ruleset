@@ -7,9 +7,9 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 0 | 181303 | 25039 | 12241 | 220 | 12578 | = 无变化 |
-| `ai` | 1 | 0 | 2427 | 224 | 0 | 0 | 224 | = 无变化 |
-| `direct-domain` | 14 | 0 | 44744 | 10738 | 462 | 2796 | 7480 | +13 / -1 |
+| `ads` | 8 | 0 | 181303 | 25041 | 12241 | 222 | 12578 | = 无变化 |
+| `ai` | 1 | 0 | 2457 | 228 | 0 | 0 | 228 | +4 / -0 |
+| `direct-domain` | 14 | 0 | 44703 | 10735 | 462 | 2796 | 7477 | +0 / -3 |
 | `direct-ip` | 1 | 0 | 34259 | 8101 | 0 | 0 | 8101 | = 无变化 |
 | `google` | 1 | 0 | 7099 | 941 | 0 | 78 | 863 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -28,8 +28,8 @@
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
 | `ads` | 137 | 12394 | 24 | 1 | 22 | 0 | ✅ |
-| `ai` | 37 | 186 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 919 | 6552 | 0 | 9 | 0 | 0 | ✅ |
+| `ai` | 39 | 188 | 0 | 1 | 0 | 0 | ✅ |
+| `direct-domain` | 919 | 6549 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8101 | 0 | ✅ |
 | `google` | 31 | 830 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
@@ -55,8 +55,8 @@
 |---|---|
 | 上游数 / 本地条目 | 8 / 0 |
 | 产物 | `dist/ads.srs` — 181303 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 25039 / 12798 / 12578 |
-| 删除: 上游重复 / 被覆盖 | 12241 / 220 |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 25041 / 12800 / 12578 |
+| 删除: 上游重复 / 被覆盖 | 12241 / 222 |
 | 匹配器 | domain=137, domain_suffix=12394, domain_keyword=24, domain_regex=1, ip_cidr=22 |
 | 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
@@ -65,7 +65,7 @@
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-category-ads-all.srs` | 8175 B | 910 |
+| `geosite-category-ads-all.srs` | 8192 B | 912 |
 | `adblocksingboxlite.srs` | 63468 B | 8480 |
 | `geosite-category-social-media-!cn@ads.srs` | 260 B | 21 |
 | `geosite-category-social-media-cn@ads.srs` | 81 B | 2 |
@@ -81,38 +81,47 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 1 / 0 |
-| 产物 | `dist/ai.srs` — 2427 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 224 / 224 / 224 |
+| 产物 | `dist/ai.srs` — 2457 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 228 / 228 / 228 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
-| 匹配器 | domain=37, domain_suffix=186, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 匹配器 | domain=39, domain_suffix=188, domain_keyword=0, domain_regex=1, ip_cidr=0 |
+| 与上次提交对比 | +4 / -0 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-category-ai-!cn.srs` | 2424 B | 224 |
+| `geosite-category-ai-!cn.srs` | 2454 B | 228 |
 
 </details>
+
+与上次相比 **新增 4 条**（前 10 条）：
+
+```
+domain	o207216.ingest.sentry.io
+domain	o207216.ingest.us.sentry.io
+domain_suffix	openaimerge.com
+domain_suffix	searchgpt.com
+```
 
 ### direct-domain
 
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 14 / 0 |
-| 产物 | `dist/direct-domain.srs` — 44744 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10738 / 10276 / 7480 |
+| 产物 | `dist/direct-domain.srs` — 44703 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10735 / 10273 / 7477 |
 | 删除: 上游重复 / 被覆盖 | 462 / 2796 |
-| 匹配器 | domain=919, domain_suffix=6552, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +13 / -1 |
+| 匹配器 | domain=919, domain_suffix=6549, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +0 / -3 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 60938 B | 9683 |
+| `geosite-cn.srs` | 60939 B | 9680 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `geosite-115.srs` | 172 B | 14 |
@@ -129,25 +138,12 @@
 
 </details>
 
-与上次相比 **移除 1 条**（前 10 条，完整见明细文件）：
+与上次相比 **移除 3 条**（前 10 条，完整见明细文件）：
 
 ```
-domain_suffix	.xihuan
-```
-
-与上次相比 **新增 13 条**（前 10 条）：
-
-```
-domain_suffix	96225.com
-domain_suffix	cyctapp.com
-domain_suffix	fmetro.net
-domain_suffix	fzmtr.com
-domain_suffix	gzyct.com
-domain_suffix	hmhpay.com
-domain_suffix	hzmetro.com
-domain_suffix	hzmetro.net
-domain_suffix	i-amtr.com
-domain_suffix	szlhtram.com
+domain_suffix	analytics.tiktok.com
+domain_suffix	dt.dbankcloud.ru
+domain_suffix	htrace.wetvinfo.com
 ```
 
 ### direct-ip
