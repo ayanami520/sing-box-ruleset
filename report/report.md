@@ -8,8 +8,8 @@
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
 | `ads` | 8 | 0 | 181303 | 25041 | 12241 | 222 | 12578 | = 无变化 |
-| `ai` | 1 | 0 | 2457 | 228 | 0 | 0 | 228 | +4 / -0 |
-| `direct-domain` | 14 | 0 | 44703 | 10735 | 462 | 2796 | 7477 | +0 / -3 |
+| `ai` | 1 | 0 | 2457 | 228 | 0 | 0 | 228 | = 无变化 |
+| `direct-domain` | 14 | 0 | 44703 | 10735 | 462 | 2796 | 7477 | = 无变化 |
 | `direct-ip` | 1 | 0 | 34259 | 8101 | 0 | 0 | 8101 | = 无变化 |
 | `google` | 1 | 0 | 7099 | 941 | 0 | 78 | 863 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -85,7 +85,7 @@
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 228 / 228 / 228 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=39, domain_suffix=188, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | +4 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
@@ -96,15 +96,6 @@
 
 </details>
 
-与上次相比 **新增 4 条**（前 10 条）：
-
-```
-domain	o207216.ingest.sentry.io
-domain	o207216.ingest.us.sentry.io
-domain_suffix	openaimerge.com
-domain_suffix	searchgpt.com
-```
-
 ### direct-domain
 
 | 项 | 值 |
@@ -114,7 +105,7 @@ domain_suffix	searchgpt.com
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 10735 / 10273 / 7477 |
 | 删除: 上游重复 / 被覆盖 | 462 / 2796 |
 | 匹配器 | domain=919, domain_suffix=6549, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +0 / -3 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
@@ -137,14 +128,6 @@ domain_suffix	searchgpt.com
 | `singbox.json` | 19907 B | 454 |
 
 </details>
-
-与上次相比 **移除 3 条**（前 10 条，完整见明细文件）：
-
-```
-domain_suffix	analytics.tiktok.com
-domain_suffix	dt.dbankcloud.ru
-domain_suffix	htrace.wetvinfo.com
-```
 
 ### direct-ip
 
