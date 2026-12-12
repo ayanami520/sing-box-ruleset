@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3230 行 (dup=434, covered=2796); 提交版上限 2000 行
+# 本次共 3236 行 (dup=434, covered=2802); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -699,6 +699,8 @@ covered	domain_suffix	acfunchina.cn	cn
 covered	domain_suffix	acgab.cn	cn
 covered	domain_suffix	acimg.cn	cn
 covered	domain_suffix	acjs.aliyun.com	aliyun.com
+covered	domain_suffix	ad-cdn.qingting.fm	qingting.fm
+covered	domain_suffix	ad-cdn.qtfm.cn	cn
 covered	domain_suffix	ad.api.3g.youku.com	youku.com
 covered	domain_suffix	ad.api.mobile.youku.com	youku.com
 covered	domain_suffix	ad.api.moji.com	moji.com
@@ -708,7 +710,9 @@ covered	domain_suffix	ad.intl.xiaomi.com	xiaomi.com
 covered	domain_suffix	ad.m.iqiyi.com	iqiyi.com
 covered	domain_suffix	ad.mi.com	mi.com
 covered	domain_suffix	ad.mobile.youku.com	youku.com
+covered	domain_suffix	ad.qingting.fm	qingting.fm
 covered	domain_suffix	ad.qq.com	qq.com
+covered	domain_suffix	ad.qtfm.cn	cn
 covered	domain_suffix	ad.qun.qq.com	qq.com
 covered	domain_suffix	ad.sina.com.cn	cn
 covered	domain_suffix	ad.tencentmusic.com	tencentmusic.com
@@ -739,6 +743,8 @@ covered	domain_suffix	adidas.com.cn	cn
 covered	domain_suffix	adidasspecialtysports.cn	cn
 covered	domain_suffix	adimg.mobile.sina.cn	cn
 covered	domain_suffix	adimg.uve.weibo.com	weibo.com
+covered	domain_suffix	adlaunch.qingting.fm	qingting.fm
+covered	domain_suffix	adlaunch.qtfm.cn	cn
 covered	domain_suffix	admob.xiaomi.com	xiaomi.com
 covered	domain_suffix	admusicpic.music.126.net	126.net
 covered	domain_suffix	adnet.qq.com	qq.com
@@ -1999,10 +2005,4 @@ covered	domain_suffix	jdlike.cn	cn
 covered	domain_suffix	jetbrains.com.cn	cn
 covered	domain_suffix	jfdaily.com.cn	cn
 covered	domain_suffix	jhwan.com.cn	cn
-covered	domain_suffix	jhzq.com.cn	cn
-covered	domain_suffix	jiaoyimao.cn	cn
-covered	domain_suffix	jiemian.com.cn	cn
-covered	domain_suffix	jiguang.cn	cn
-covered	domain_suffix	jinantimes.com.cn	cn
-covered	domain_suffix	jingdonghealth.cn	cn
-# ... 已截断: 共 3230 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+# ... 已截断: 共 3236 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
