@@ -8,9 +8,9 @@
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
 | `ads` | 8 | 0 | 181366 | 25047 | 12246 | 222 | 12579 | = 无变化 |
-| `ai` | 1 | 0 | 2540 | 238 | 0 | 0 | 238 | +8 / -0 |
+| `ai` | 1 | 0 | 2540 | 238 | 0 | 0 | 238 | = 无变化 |
 | `direct-domain` | 14 | 0 | 44723 | 10740 | 462 | 2802 | 7476 | = 无变化 |
-| `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | +122 / -55 |
+| `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
 | `google` | 1 | 0 | 7099 | 941 | 0 | 78 | 863 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
 | `steam-proxy` | 0 | 38 | 460 | 38 | 0 | 0 | 38 | = 无变化 |
@@ -85,7 +85,7 @@
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 238 / 238 / 238 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=45, domain_suffix=192, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | +8 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
@@ -95,19 +95,6 @@
 | `geosite-category-ai-!cn.srs` | 2537 B | 238 |
 
 </details>
-
-与上次相比 **新增 8 条**（前 10 条）：
-
-```
-domain	aicode.clients.google.com
-domain	aicode.clients6.google.com
-domain	alkalicore-pa.clients.google.com
-domain	alkalimakersuite-pa.clients.google.com
-domain	antigravity.static.usercontent.goog
-domain	webchannel-alkalimakersuite-pa.clients.google.com
-domain_suffix	antigravity.google.com
-domain_suffix	qwen.com
-```
 
 ### direct-domain
 
@@ -151,7 +138,7 @@ domain_suffix	qwen.com
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 8168 / 8168 / 8168 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=0, domain_suffix=0, domain_keyword=0, domain_regex=0, ip_cidr=8168 |
-| 与上次提交对比 | +122 / -55 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/direct-ip.txt`](removed/direct-ip.txt) |
 
 <details><summary>上游明细</summary>
@@ -161,36 +148,6 @@ domain_suffix	qwen.com
 | `geoip-cn.srs` | 36036 B | 8168 |
 
 </details>
-
-与上次相比 **移除 55 条**（前 10 条，完整见明细文件）：
-
-```
-ip_cidr	103.158.190.0/23
-ip_cidr	103.170.210.0/23
-ip_cidr	103.218.24.0/24
-ip_cidr	103.218.26.0/23
-ip_cidr	103.237.94.0/24
-ip_cidr	106.111.0.0/16
-ip_cidr	114.224.0.0/11
-ip_cidr	117.93.132.64/31
-ip_cidr	117.93.132.67/32
-ip_cidr	117.93.132.68/30
-```
-
-与上次相比 **新增 122 条**（前 10 条）：
-
-```
-ip_cidr	106.111.0.0/17
-ip_cidr	106.111.128.0/19
-ip_cidr	106.111.160.0/21
-ip_cidr	106.111.168.0/22
-ip_cidr	106.111.172.0/24
-ip_cidr	106.111.173.0/27
-ip_cidr	106.111.173.128/25
-ip_cidr	106.111.173.32/29
-ip_cidr	106.111.173.40/30
-ip_cidr	106.111.173.44/31
-```
 
 ### google
 
