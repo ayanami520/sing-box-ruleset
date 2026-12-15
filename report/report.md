@@ -8,10 +8,10 @@
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
 | `ads` | 8 | 0 | 181366 | 25047 | 12246 | 222 | 12579 | = 无变化 |
-| `ai` | 1 | 0 | 2540 | 238 | 0 | 0 | 238 | = 无变化 |
+| `ai` | 1 | 0 | 2547 | 239 | 0 | 0 | 239 | +1 / -0 |
 | `direct-domain` | 14 | 0 | 44723 | 10740 | 462 | 2802 | 7476 | = 无变化 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
-| `google` | 1 | 0 | 7099 | 941 | 0 | 78 | 863 | = 无变化 |
+| `google` | 1 | 0 | 7099 | 942 | 0 | 78 | 864 | +1 / -0 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
 | `steam-proxy` | 0 | 38 | 460 | 38 | 0 | 0 | 38 | = 无变化 |
 | `tailscale` | 1 | 0 | 80 | 3 | 0 | 0 | 3 | = 无变化 |
@@ -28,10 +28,10 @@
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
 | `ads` | 137 | 12395 | 24 | 1 | 22 | 0 | ✅ |
-| `ai` | 45 | 192 | 0 | 1 | 0 | 0 | ✅ |
+| `ai` | 45 | 193 | 0 | 1 | 0 | 0 | ✅ |
 | `direct-domain` | 919 | 6548 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8168 | 0 | ✅ |
-| `google` | 31 | 830 | 0 | 2 | 0 | 0 | ✅ |
+| `google` | 31 | 831 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
 | `steam-proxy` | 0 | 38 | 0 | 0 | 0 | 0 | ✅ |
 | `tailscale` | 0 | 3 | 0 | 0 | 0 | 0 | ✅ |
@@ -81,20 +81,26 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 1 / 0 |
-| 产物 | `dist/ai.srs` — 2540 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 238 / 238 / 238 |
+| 产物 | `dist/ai.srs` — 2547 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 239 / 239 / 239 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
-| 匹配器 | domain=45, domain_suffix=192, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 匹配器 | domain=45, domain_suffix=193, domain_keyword=0, domain_regex=1, ip_cidr=0 |
+| 与上次提交对比 | +1 / -0 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-category-ai-!cn.srs` | 2537 B | 238 |
+| `geosite-category-ai-!cn.srs` | 2544 B | 239 |
 
 </details>
+
+与上次相比 **新增 1 条**（前 10 条）：
+
+```
+domain_suffix	g.ai
+```
 
 ### direct-domain
 
@@ -155,19 +161,25 @@
 |---|---|
 | 上游数 / 本地条目 | 1 / 0 |
 | 产物 | `dist/google.srs` — 7099 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 941 / 941 / 863 |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 942 / 942 / 864 |
 | 删除: 上游重复 / 被覆盖 | 0 / 78 |
-| 匹配器 | domain=31, domain_suffix=830, domain_keyword=0, domain_regex=2, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 匹配器 | domain=31, domain_suffix=831, domain_keyword=0, domain_regex=2, ip_cidr=0 |
+| 与上次提交对比 | +1 / -0 |
 | 明细 | [`report/removed/google.txt`](removed/google.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-google.srs` | 7817 B | 941 |
+| `geosite-google.srs` | 7786 B | 942 |
 
 </details>
+
+与上次相比 **新增 1 条**（前 10 条）：
+
+```
+domain_suffix	g.ai
+```
 
 ### steam-cn
 
