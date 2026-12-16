@@ -7,17 +7,17 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 0 | 181366 | 25047 | 12246 | 222 | 12579 | = 无变化 |
-| `ai` | 1 | 0 | 2547 | 239 | 0 | 0 | 239 | +1 / -0 |
-| `direct-domain` | 14 | 0 | 44723 | 10740 | 462 | 2802 | 7476 | = 无变化 |
+| `ads` | 8 | 0 | 181360 | 25046 | 12245 | 221 | 12580 | +1 / -0 |
+| `ai` | 1 | 0 | 2555 | 240 | 0 | 0 | 240 | +1 / -0 |
+| `direct-domain` | 14 | 0 | 44724 | 10739 | 462 | 2802 | 7475 | +0 / -1 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
-| `google` | 1 | 0 | 7099 | 942 | 0 | 78 | 864 | +1 / -0 |
+| `google` | 1 | 0 | 7135 | 944 | 0 | 78 | 866 | +2 / -0 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
 | `steam-proxy` | 0 | 38 | 460 | 38 | 0 | 0 | 38 | = 无变化 |
 | `tailscale` | 1 | 0 | 80 | 3 | 0 | 0 | 3 | = 无变化 |
 | `twitter` | 1 | 0 | 315 | 24 | 0 | 0 | 24 | = 无变化 |
 | `us` | 1 | 8 | 714 | 60 | 0 | 0 | 60 | = 无变化 |
-| `youtube` | 1 | 0 | 1279 | 178 | 0 | 1 | 177 | = 无变化 |
+| `youtube` | 1 | 0 | 1310 | 179 | 0 | 1 | 178 | +1 / -0 |
 
 - `原始条目` = 各上游条目直接相加（`local/` 手写条目也算在内，含重复）；`最终条目` 才是写进 `.srs` 的条数。
 - `覆盖删除` = 被更短的 `domain_suffix` 覆盖而剔除的条目（语义等价）。
@@ -27,17 +27,17 @@
 
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
-| `ads` | 137 | 12395 | 24 | 1 | 22 | 0 | ✅ |
-| `ai` | 45 | 193 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 919 | 6548 | 0 | 9 | 0 | 0 | ✅ |
+| `ads` | 137 | 12396 | 24 | 1 | 22 | 0 | ✅ |
+| `ai` | 45 | 194 | 0 | 1 | 0 | 0 | ✅ |
+| `direct-domain` | 919 | 6547 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8168 | 0 | ✅ |
-| `google` | 31 | 831 | 0 | 2 | 0 | 0 | ✅ |
+| `google` | 31 | 833 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
 | `steam-proxy` | 0 | 38 | 0 | 0 | 0 | 0 | ✅ |
 | `tailscale` | 0 | 3 | 0 | 0 | 0 | 0 | ✅ |
 | `twitter` | 0 | 24 | 0 | 0 | 0 | 0 | ✅ |
 | `us` | 0 | 59 | 1 | 0 | 0 | 0 | ✅ |
-| `youtube` | 1 | 176 | 0 | 0 | 0 | 0 | ✅ |
+| `youtube` | 1 | 177 | 0 | 0 | 0 | 0 | ✅ |
 
 - `domain` / `domain_suffix`：简洁字典树查找，**耗时与条数无关**，只看域名长度 ⇒ 放多少条都基本不影响速度。
 - `domain_keyword`（阈值 300）：源码为 `for` 循环 + `strings.Contains`，**随条数线性变慢**。
@@ -54,18 +54,18 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 8 / 0 |
-| 产物 | `dist/ads.srs` — 181366 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 25047 / 12801 / 12579 |
-| 删除: 上游重复 / 被覆盖 | 12246 / 222 |
-| 匹配器 | domain=137, domain_suffix=12395, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | = 无变化 |
+| 产物 | `dist/ads.srs` — 181360 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 25046 / 12801 / 12580 |
+| 删除: 上游重复 / 被覆盖 | 12245 / 221 |
+| 匹配器 | domain=137, domain_suffix=12396, domain_keyword=24, domain_regex=1, ip_cidr=22 |
+| 与上次提交对比 | +1 / -0 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-category-ads-all.srs` | 8266 B | 918 |
+| `geosite-category-ads-all.srs` | 8252 B | 917 |
 | `adblocksingboxlite.srs` | 63468 B | 8480 |
 | `geosite-category-social-media-!cn@ads.srs` | 260 B | 21 |
 | `geosite-category-social-media-cn@ads.srs` | 81 B | 2 |
@@ -76,15 +76,21 @@
 
 </details>
 
+与上次相比 **新增 1 条**（前 10 条）：
+
+```
+domain_suffix	doubleclick.ne.jp
+```
+
 ### ai
 
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 1 / 0 |
-| 产物 | `dist/ai.srs` — 2547 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 239 / 239 / 239 |
+| 产物 | `dist/ai.srs` — 2555 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 240 / 240 / 240 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
-| 匹配器 | domain=45, domain_suffix=193, domain_keyword=0, domain_regex=1, ip_cidr=0 |
+| 匹配器 | domain=45, domain_suffix=194, domain_keyword=0, domain_regex=1, ip_cidr=0 |
 | 与上次提交对比 | +1 / -0 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
@@ -92,14 +98,14 @@
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-category-ai-!cn.srs` | 2544 B | 239 |
+| `geosite-category-ai-!cn.srs` | 2554 B | 240 |
 
 </details>
 
 与上次相比 **新增 1 条**（前 10 条）：
 
 ```
-domain_suffix	g.ai
+domain_suffix	undetectable.ai
 ```
 
 ### direct-domain
@@ -107,18 +113,18 @@ domain_suffix	g.ai
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 14 / 0 |
-| 产物 | `dist/direct-domain.srs` — 44723 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10740 / 10278 / 7476 |
+| 产物 | `dist/direct-domain.srs` — 44724 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10739 / 10277 / 7475 |
 | 删除: 上游重复 / 被覆盖 | 462 / 2802 |
-| 匹配器 | domain=919, domain_suffix=6548, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 匹配器 | domain=919, domain_suffix=6547, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +0 / -1 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 60973 B | 9685 |
+| `geosite-cn.srs` | 60953 B | 9684 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `geosite-115.srs` | 172 B | 14 |
@@ -134,6 +140,12 @@ domain_suffix	g.ai
 | `singbox.json` | 19907 B | 454 |
 
 </details>
+
+与上次相比 **移除 1 条**（前 10 条，完整见明细文件）：
+
+```
+domain_suffix	900.la
+```
 
 ### direct-ip
 
@@ -160,25 +172,26 @@ domain_suffix	g.ai
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 1 / 0 |
-| 产物 | `dist/google.srs` — 7099 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 942 / 942 / 864 |
+| 产物 | `dist/google.srs` — 7135 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 944 / 944 / 866 |
 | 删除: 上游重复 / 被覆盖 | 0 / 78 |
-| 匹配器 | domain=31, domain_suffix=831, domain_keyword=0, domain_regex=2, ip_cidr=0 |
-| 与上次提交对比 | +1 / -0 |
+| 匹配器 | domain=31, domain_suffix=833, domain_keyword=0, domain_regex=2, ip_cidr=0 |
+| 与上次提交对比 | +2 / -0 |
 | 明细 | [`report/removed/google.txt`](removed/google.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-google.srs` | 7786 B | 942 |
+| `geosite-google.srs` | 7840 B | 944 |
 
 </details>
 
-与上次相比 **新增 1 条**（前 10 条）：
+与上次相比 **新增 2 条**（前 10 条）：
 
 ```
-domain_suffix	g.ai
+domain_suffix	doubleclick.ne.jp
+domain_suffix	youtube-3rd-party.com
 ```
 
 ### steam-cn
@@ -288,17 +301,23 @@ domain_suffix	g.ai
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 1 / 0 |
-| 产物 | `dist/youtube.srs` — 1279 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 178 / 178 / 177 |
+| 产物 | `dist/youtube.srs` — 1310 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 179 / 179 / 178 |
 | 删除: 上游重复 / 被覆盖 | 0 / 1 |
-| 匹配器 | domain=1, domain_suffix=176, domain_keyword=0, domain_regex=0, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 匹配器 | domain=1, domain_suffix=177, domain_keyword=0, domain_regex=0, ip_cidr=0 |
+| 与上次提交对比 | +1 / -0 |
 | 明细 | [`report/removed/youtube.txt`](removed/youtube.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-youtube.srs` | 1272 B | 178 |
+| `geosite-youtube.srs` | 1303 B | 179 |
 
 </details>
+
+与上次相比 **新增 1 条**（前 10 条）：
+
+```
+domain_suffix	youtube-3rd-party.com
+```
