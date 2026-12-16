@@ -7,17 +7,17 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 0 | 181360 | 25046 | 12245 | 221 | 12580 | +1 / -0 |
-| `ai` | 1 | 0 | 2555 | 240 | 0 | 0 | 240 | +1 / -0 |
-| `direct-domain` | 14 | 0 | 44724 | 10739 | 462 | 2802 | 7475 | +0 / -1 |
+| `ads` | 8 | 0 | 181360 | 25046 | 12245 | 221 | 12580 | = 无变化 |
+| `ai` | 1 | 0 | 2555 | 240 | 0 | 0 | 240 | = 无变化 |
+| `direct-domain` | 14 | 0 | 44724 | 10739 | 462 | 2802 | 7475 | = 无变化 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
-| `google` | 1 | 0 | 7135 | 944 | 0 | 78 | 866 | +2 / -0 |
+| `google` | 1 | 0 | 7135 | 944 | 0 | 78 | 866 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
 | `steam-proxy` | 0 | 38 | 460 | 38 | 0 | 0 | 38 | = 无变化 |
 | `tailscale` | 1 | 0 | 80 | 3 | 0 | 0 | 3 | = 无变化 |
 | `twitter` | 1 | 0 | 315 | 24 | 0 | 0 | 24 | = 无变化 |
 | `us` | 1 | 8 | 714 | 60 | 0 | 0 | 60 | = 无变化 |
-| `youtube` | 1 | 0 | 1310 | 179 | 0 | 1 | 178 | +1 / -0 |
+| `youtube` | 1 | 0 | 1310 | 179 | 0 | 1 | 178 | = 无变化 |
 
 - `原始条目` = 各上游条目直接相加（`local/` 手写条目也算在内，含重复）；`最终条目` 才是写进 `.srs` 的条数。
 - `覆盖删除` = 被更短的 `domain_suffix` 覆盖而剔除的条目（语义等价）。
@@ -58,7 +58,7 @@
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 25046 / 12801 / 12580 |
 | 删除: 上游重复 / 被覆盖 | 12245 / 221 |
 | 匹配器 | domain=137, domain_suffix=12396, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | +1 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -76,12 +76,6 @@
 
 </details>
 
-与上次相比 **新增 1 条**（前 10 条）：
-
-```
-domain_suffix	doubleclick.ne.jp
-```
-
 ### ai
 
 | 项 | 值 |
@@ -91,7 +85,7 @@ domain_suffix	doubleclick.ne.jp
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 240 / 240 / 240 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=45, domain_suffix=194, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | +1 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
@@ -102,12 +96,6 @@ domain_suffix	doubleclick.ne.jp
 
 </details>
 
-与上次相比 **新增 1 条**（前 10 条）：
-
-```
-domain_suffix	undetectable.ai
-```
-
 ### direct-domain
 
 | 项 | 值 |
@@ -117,14 +105,14 @@ domain_suffix	undetectable.ai
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 10739 / 10277 / 7475 |
 | 删除: 上游重复 / 被覆盖 | 462 / 2802 |
 | 匹配器 | domain=919, domain_suffix=6547, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +0 / -1 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 60953 B | 9684 |
+| `geosite-cn.srs` | 60954 B | 9684 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `geosite-115.srs` | 172 B | 14 |
@@ -140,12 +128,6 @@ domain_suffix	undetectable.ai
 | `singbox.json` | 19907 B | 454 |
 
 </details>
-
-与上次相比 **移除 1 条**（前 10 条，完整见明细文件）：
-
-```
-domain_suffix	900.la
-```
 
 ### direct-ip
 
@@ -176,7 +158,7 @@ domain_suffix	900.la
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 944 / 944 / 866 |
 | 删除: 上游重复 / 被覆盖 | 0 / 78 |
 | 匹配器 | domain=31, domain_suffix=833, domain_keyword=0, domain_regex=2, ip_cidr=0 |
-| 与上次提交对比 | +2 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/google.txt`](removed/google.txt) |
 
 <details><summary>上游明细</summary>
@@ -186,13 +168,6 @@ domain_suffix	900.la
 | `geosite-google.srs` | 7840 B | 944 |
 
 </details>
-
-与上次相比 **新增 2 条**（前 10 条）：
-
-```
-domain_suffix	doubleclick.ne.jp
-domain_suffix	youtube-3rd-party.com
-```
 
 ### steam-cn
 
@@ -305,7 +280,7 @@ domain_suffix	youtube-3rd-party.com
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 179 / 179 / 178 |
 | 删除: 上游重复 / 被覆盖 | 0 / 1 |
 | 匹配器 | domain=1, domain_suffix=177, domain_keyword=0, domain_regex=0, ip_cidr=0 |
-| 与上次提交对比 | +1 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/youtube.txt`](removed/youtube.txt) |
 
 <details><summary>上游明细</summary>
@@ -315,9 +290,3 @@ domain_suffix	youtube-3rd-party.com
 | `geosite-youtube.srs` | 1303 B | 179 |
 
 </details>
-
-与上次相比 **新增 1 条**（前 10 条）：
-
-```
-domain_suffix	youtube-3rd-party.com
-```
