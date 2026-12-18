@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3236 行 (dup=434, covered=2802); 提交版上限 2000 行
+# 本次共 3237 行 (dup=435, covered=2802); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -13,6 +13,7 @@ dup	domain	a5.mzstatic.com
 dup	domain	adcdownload.apple.com
 dup	domain	adcdownload.apple.com.akadns.net
 dup	domain	alibaba.cdn.steampipe.steamcontent.com
+dup	domain	amp-api-edge.media.apple.com
 dup	domain	amp-api-edge.music.apple.com
 dup	domain	amp-api-updates.apps.apple.com
 dup	domain	amp-api.media.apple.com
@@ -2004,5 +2005,4 @@ covered	domain_suffix	jdl.com.cn	cn
 covered	domain_suffix	jdlike.cn	cn
 covered	domain_suffix	jetbrains.com.cn	cn
 covered	domain_suffix	jfdaily.com.cn	cn
-covered	domain_suffix	jhwan.com.cn	cn
-# ... 已截断: 共 3236 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+# ... 已截断: 共 3237 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
