@@ -8,8 +8,8 @@
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
 | `ads` | 8 | 0 | 181360 | 25046 | 12245 | 221 | 12580 | = 无变化 |
-| `ai` | 1 | 0 | 2593 | 242 | 0 | 0 | 242 | +2 / -0 |
-| `direct-domain` | 14 | 0 | 44766 | 10745 | 463 | 2802 | 7480 | +5 / -0 |
+| `ai` | 1 | 0 | 2593 | 242 | 0 | 0 | 242 | = 无变化 |
+| `direct-domain` | 14 | 0 | 44763 | 10747 | 463 | 2802 | 7482 | +2 / -0 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
 | `google` | 1 | 0 | 7135 | 944 | 0 | 78 | 866 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -29,7 +29,7 @@
 |---|---|---|---|---|---|---|---|
 | `ads` | 137 | 12396 | 24 | 1 | 22 | 0 | ✅ |
 | `ai` | 45 | 196 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 921 | 6550 | 0 | 9 | 0 | 0 | ✅ |
+| `direct-domain` | 921 | 6552 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8168 | 0 | ✅ |
 | `google` | 31 | 833 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
@@ -85,7 +85,7 @@
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 242 / 242 / 242 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=45, domain_suffix=196, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | +2 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
@@ -96,30 +96,23 @@
 
 </details>
 
-与上次相比 **新增 2 条**（前 10 条）：
-
-```
-domain_suffix	openaifoundation.org
-domain_suffix	tabbit.ai
-```
-
 ### direct-domain
 
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 14 / 0 |
-| 产物 | `dist/direct-domain.srs` — 44766 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10745 / 10282 / 7480 |
+| 产物 | `dist/direct-domain.srs` — 44763 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10747 / 10284 / 7482 |
 | 删除: 上游重复 / 被覆盖 | 463 / 2802 |
-| 匹配器 | domain=921, domain_suffix=6550, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +5 / -0 |
+| 匹配器 | domain=921, domain_suffix=6552, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +2 / -0 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 61006 B | 9689 |
+| `geosite-cn.srs` | 60995 B | 9691 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `geosite-115.srs` | 172 B | 14 |
@@ -136,14 +129,11 @@ domain_suffix	tabbit.ai
 
 </details>
 
-与上次相比 **新增 5 条**（前 10 条）：
+与上次相比 **新增 2 条**（前 10 条）：
 
 ```
-domain	amp-api-edge.media.apple.com
-domain	sandbox.itunes.apple.com
-domain_suffix	appmiaoda.com
-domain_suffix	moark.com
-domain_suffix	tabbit.com
+domain_suffix	flashcat.cloud
+domain_suffix	flashduty.com
 ```
 
 ### direct-ip
