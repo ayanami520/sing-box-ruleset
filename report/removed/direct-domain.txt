@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3237 行 (dup=435, covered=2802); 提交版上限 2000 行
+# 本次共 3269 行 (dup=435, covered=2834); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -858,6 +858,8 @@ covered	domain_suffix	amzndns-cn.cn	cn
 covered	domain_suffix	analytics.163.com	163.com
 covered	domain_suffix	ancientbooks.cn	cn
 covered	domain_suffix	andfx.cn	cn
+covered	domain_suffix	anfutong.cn	cn
+covered	domain_suffix	anfutong.com.cn	cn
 covered	domain_suffix	animetamashi.cn	cn
 covered	domain_suffix	anitabi.cn	cn
 covered	domain_suffix	anitama.cn	cn
@@ -1011,6 +1013,8 @@ covered	domain_suffix	beats2.com.cn	cn
 covered	domain_suffix	beats4.cn	cn
 covered	domain_suffix	beatsbydre.com.cn	cn
 covered	domain_suffix	beatsep.cn	cn
+covered	domain_suffix	beibao.cn	cn
+covered	domain_suffix	beibao.com.cn	cn
 covered	domain_suffix	beifangsl.cn	cn
 covered	domain_suffix	beingfine.cn	cn
 covered	domain_suffix	beingfine.com.cn	cn
@@ -1627,6 +1631,7 @@ covered	domain_suffix	fenbike.cn	cn
 covered	domain_suffix	fenbilantian.cn	cn
 covered	domain_suffix	fengkongcloud.cn	cn
 covered	domain_suffix	fenxi.360.cn	cn
+covered	domain_suffix	financialsoccer.com.cn	cn
 covered	domain_suffix	findlaw.cn	cn
 covered	domain_suffix	fjctyiptv.cn	cn
 covered	domain_suffix	flgff.cn	cn
@@ -1780,6 +1785,7 @@ covered	domain_suffix	hikunpeng.cn	cn
 covered	domain_suffix	hikunpeng.com.cn	cn
 covered	domain_suffix	hisilicon.com.cn	cn
 covered	domain_suffix	hiu58.cn	cn
+covered	domain_suffix	hivoice.cn	cn
 covered	domain_suffix	hjfile.cn	cn
 covered	domain_suffix	hm.baidu.com	baidu.com
 covered	domain_suffix	hm.com.cn	cn
@@ -1999,10 +2005,4 @@ covered	domain_suffix	japps.cn	cn
 covered	domain_suffix	jd-ex.cn	cn
 covered	domain_suffix	jd-ex.com.cn	cn
 covered	domain_suffix	jd.cn	cn
-covered	domain_suffix	jd.com.cn	cn
-covered	domain_suffix	jdl.cn	cn
-covered	domain_suffix	jdl.com.cn	cn
-covered	domain_suffix	jdlike.cn	cn
-covered	domain_suffix	jetbrains.com.cn	cn
-covered	domain_suffix	jfdaily.com.cn	cn
-# ... 已截断: 共 3237 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+# ... 已截断: 共 3269 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
