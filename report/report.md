@@ -8,10 +8,10 @@
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
 | `ads` | 8 | 0 | 181360 | 25046 | 12245 | 221 | 12580 | = 无变化 |
-| `ads-domain` | 派生(ads) | 0 | 181246 | 12558 | 0 | 0 | 12558 | 🆕 首次 (无上次产物可比) |
-| `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | 🆕 首次 (无上次产物可比) |
-| `ai` | 1 | 0 | 2639 | 251 | 0 | 0 | 251 | +9 / -0 |
-| `direct-domain` | 14 | 0 | 44780 | 10781 | 463 | 2834 | 7484 | +2 / -0 |
+| `ads-domain` | 派生(ads) | 0 | 181246 | 12558 | 0 | 0 | 12558 | = 无变化 |
+| `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
+| `ai` | 1 | 0 | 2639 | 251 | 0 | 0 | 251 | = 无变化 |
+| `direct-domain` | 14 | 0 | 44780 | 10781 | 463 | 2834 | 7484 | = 无变化 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
 | `google` | 1 | 0 | 7135 | 944 | 0 | 78 | 866 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -89,7 +89,7 @@
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 251 / 251 / 251 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=45, domain_suffix=205, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | +9 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
@@ -100,20 +100,6 @@
 
 </details>
 
-与上次相比 **新增 9 条**（前 10 条）：
-
-```
-domain_suffix	bolt.new
-domain_suffix	kling.ai
-domain_suffix	lovable.app
-domain_suffix	lovable.dev
-domain_suffix	lovableproject.com
-domain_suffix	suno.ai
-domain_suffix	suno.com
-domain_suffix	v0.app
-domain_suffix	v0.dev
-```
-
 ### direct-domain
 
 | 项 | 值 |
@@ -123,7 +109,7 @@ domain_suffix	v0.dev
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 10781 / 10318 / 7484 |
 | 删除: 上游重复 / 被覆盖 | 463 / 2834 |
 | 匹配器 | domain=921, domain_suffix=6554, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +2 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
@@ -146,13 +132,6 @@ domain_suffix	v0.dev
 | `singbox.json` | 19907 B | 454 |
 
 </details>
-
-与上次相比 **新增 2 条**（前 10 条）：
-
-```
-domain_suffix	stepfun.com
-domain_suffix	unisound.com
-```
 
 ### direct-ip
 
