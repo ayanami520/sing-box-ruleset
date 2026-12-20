@@ -605,6 +605,103 @@ for name in $groups; do
 	} >> "$DETAILS"
 
 	total=$((total + 1))
+
+	# ---- 10b) 按指令派生拆分产物 (# @split: domain,ip) ----
+	# 例如 sources/ads.txt 声明 "# @split: domain,ip" 时，保留 dist/ads.srs 兼容，
+	# 并直接从已合并/去重/覆盖过滤后的 kept_json 派生 dist/ads-domain.srs 与 dist/ads-ip.srs。
+	split_modes=""
+	if [ -n "$src" ]; then
+		split_modes=$(awk '/^[[:space:]]*#[[:space:]]*@split:/ { sub(/^[[:space:]]*#[[:space:]]*@split:[[:space:]]*/, ""); gsub(/[[:space:]]+/, ""); print; exit }' "$src")
+	fi
+	if [ -n "$split_modes" ]; then
+		for smode in $(printf '%s' "$split_modes" | tr ',' ' '); do
+			sub_name="${name}-${smode}"
+			sub_json="$PARTS/$sub_name.json"
+			sub_flat="$PARTS/$sub_name.flat"
+			sub_out="$FINAL/$sub_name.srs"
+
+			case "$smode" in
+				domain)
+					jq -S '
+						.rules = [
+							(.rules // [])[]
+							| with_entries(select(
+								.key == "domain" or .key == "domain_suffix" or .key == "domain_keyword" or .key == "domain_regex"
+							))
+							| select(length > 0)
+						]
+					' "$kept_json" > "$sub_json" || die "[$sub_name] 拆分 domain 失败"
+					;;
+				ip)
+					jq -S '
+						.rules = [
+							(.rules // [])[]
+							| with_entries(select(.key == "ip_cidr"))
+							| select(length > 0)
+						]
+					' "$kept_json" > "$sub_json" || die "[$sub_name] 拆分 ip 失败"
+					;;
+				*)
+					die "[$name] 未知的 @split 模式: $smode (仅支持 domain, ip)"
+					;;
+			esac
+
+			flatten "$sub_json" > "$sub_flat" || die "[$sub_name] 摊平失败"
+			sub_kept=$(wc -l < "$sub_flat" | tr -d ' ')
+			sub_rules=$(jq '.rules | length' "$sub_json")
+
+			if ! "$SING_BOX" rule-set compile "$sub_json" -o "$sub_out" > "$PARTS/$sub_name.compile.log" 2>&1; then
+				cat "$PARTS/$sub_name.compile.log" >&2
+				die "[$sub_name] compile 失败"
+			fi
+
+			sub_size=$(wc -c < "$sub_out" | tr -d ' ')
+			[ "$sub_size" -ge 32 ] || die "[$sub_name] 产物仅 ${sub_size}B, 文件级别异常, 已中止"
+			[ "$sub_rules" -ge 1 ] || die "[$sub_name] 规则条目为 0, 已中止"
+			[ "$sub_kept" -ge 1 ] || die "[$sub_name] 实际规则条目为 0 (空规则集), 已中止"
+
+			sub_prev="$OUT_DIR/$sub_name.srs"
+			sub_prev_json="$PARTS/$sub_name.prev.json"
+			sub_prev_flat="$PARTS/$sub_name.prev.flat"
+			sub_added=0
+			sub_removed=0
+			sub_has_prev=0
+			if [ -s "$sub_prev" ] && "$SING_BOX" rule-set decompile "$sub_prev" -o "$sub_prev_json" 2>/dev/null; then
+				flatten "$sub_prev_json" > "$sub_prev_flat"
+				if [ -s "$sub_prev_flat" ]; then
+					sub_has_prev=1
+					sub_added=$(awk 'NR == FNR { a[$0] = 1; next } !($0 in a)' "$sub_prev_flat" "$sub_flat" | wc -l | tr -d ' ')
+					sub_removed=$(awk 'NR == FNR { a[$0] = 1; next } !($0 in a)' "$sub_flat" "$sub_prev_flat" | wc -l | tr -d ' ')
+				fi
+			fi
+			if [ "$sub_has_prev" -eq 0 ]; then
+				sub_changesum="🆕 首次 (无上次产物可比)"
+			elif [ "$sub_added" -eq 0 ] && [ "$sub_removed" -eq 0 ]; then
+				sub_changesum="= 无变化"
+			else
+				sub_changesum="+$sub_added / -$sub_removed"
+			fi
+
+			log "  -> dist/$sub_name.srs  ${sub_size}B  条目=$sub_kept (派生自 $name / $smode)"
+
+			sub_kw=$(field_count domain_keyword "$sub_flat")
+			sub_re=$(field_count domain_regex "$sub_flat")
+			printf '| `%s` | 派生(%s) | 0 | %s | %s | 0 | 0 | %s | %s |\n' \
+				"$sub_name" "$name" "$sub_size" "$sub_kept" "$sub_kept" "$sub_changesum" \
+				>> "$SUMMARY"
+			printf '| `%s` | %s | %s | %s | %s | %s | %s | %s |\n' \
+				"$sub_name" \
+				"$(field_count domain "$sub_flat")" \
+				"$(field_count domain_suffix "$sub_flat")" \
+				"$sub_kw" "$sub_re" \
+				"$(field_count ip_cidr "$sub_flat")" \
+				"$(other_count "$sub_flat")" \
+				"$([ "$sub_kw" -le "$WARN_KEYWORD_MAX" ] && [ "$sub_re" -le "$WARN_REGEX_MAX" ] && echo '✅' || echo '⚠️')" \
+				>> "$INSPECT"
+
+			total=$((total + 1))
+		done
+	fi
 done
 
 # ---- 11) 组装报告 (不含时间戳 => 内容不变时不会产生多余提交) ----

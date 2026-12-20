@@ -1,5 +1,6 @@
 # 广告拦截
-# 合并结果: dist/ads.srs
+# 合并结果: dist/ads.srs (另按 @split 派生 dist/ads-domain.srs 与 dist/ads-ip.srs)
+# @split: domain,ip
 # 路由动作: outbound = block
 
 https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ads-all.srs

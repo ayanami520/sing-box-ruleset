@@ -99,6 +99,7 @@ jobs:
           #   2) 不允许出现没有来源的孤立产物
           #   3) 文件不得小于 32B (空 .srs 约 20B)
           fail=0
+          derived=" "
           for src in sources/*.txt local/*.txt; do
             [ -e "$src" ] || continue
             name=$(basename "$src" .txt)
@@ -114,12 +115,31 @@ jobs:
               echo "::error::$f 文件异常 (${size}B)"
               fail=1
             fi
+            if [[ "$src" == sources/*.txt ]]; then
+              split_modes=$(awk '/^[[:space:]]*#[[:space:]]*@split:/ { sub(/^[[:space:]]*#[[:space:]]*@split:[[:space:]]*/, ""); gsub(/[[:space:]]+/, ""); print; exit }' "$src")
+              for smode in $(printf '%s' "$split_modes" | tr ',' ' '); do
+                sub_name="${name}-${smode}"
+                derived="${derived}${sub_name} "
+                sf="dist/$sub_name.srs"
+                if [ ! -s "$sf" ]; then
+                  echo "::error::缺少派生产物 $sf"
+                  fail=1
+                  continue
+                fi
+                ssize=$(wc -c < "$sf")
+                echo "$sf  ${ssize}B (derived from $name)"
+                if [ "$ssize" -lt 32 ]; then
+                  echo "::error::$sf 文件异常 (${ssize}B)"
+                  fail=1
+                fi
+              done
+            fi
           done
           for f in dist/*.srs; do
             [ -e "$f" ] || { echo "::error::没有生成任何 .srs"; exit 1; }
             name=$(basename "$f" .srs)
-            if [ ! -f "sources/$name.txt" ] && [ ! -f "local/$name.txt" ]; then
-              echo "::error::产物 $f 没有对应的 sources/$name.txt 或 local/$name.txt"
+            if [ ! -f "sources/$name.txt" ] && [ ! -f "local/$name.txt" ] && [[ "$derived" != *" $name "* ]]; then
+              echo "::error::产物 $f 没有对应的 sources/$name.txt、local/$name.txt 或 @split 声明"
               fail=1
             fi
           done
