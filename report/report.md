@@ -7,11 +7,11 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 1 | 168535 | 22819 | 9097 | 237 | 13485 | = 无变化 |
-| `ads-domain` | 派生(ads) | 0 | 168425 | 13463 | 0 | 0 | 13463 | = 无变化 |
+| `ads` | 8 | 1 | 168563 | 22815 | 9093 | 238 | 13484 | +7 / -8 |
+| `ads-domain` | 派生(ads) | 0 | 168449 | 13462 | 0 | 0 | 13462 | +7 / -8 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
 | `ai` | 1 | 0 | 2639 | 251 | 0 | 0 | 251 | = 无变化 |
-| `direct-domain` | 13 | 0 | 41134 | 10327 | 462 | 2769 | 7096 | +0 / -388 |
+| `direct-domain` | 13 | 0 | 41134 | 10327 | 462 | 2769 | 7096 | = 无变化 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
 | `google` | 1 | 0 | 7135 | 944 | 0 | 78 | 866 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -29,8 +29,8 @@
 
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
-| `ads` | 138 | 13300 | 24 | 1 | 22 | 0 | ✅ |
-| `ads-domain` | 138 | 13300 | 24 | 1 | 0 | 0 | ✅ |
+| `ads` | 137 | 13300 | 24 | 1 | 22 | 0 | ✅ |
+| `ads-domain` | 137 | 13300 | 24 | 1 | 0 | 0 | ✅ |
 | `ads-ip` | 0 | 0 | 0 | 0 | 22 | 0 | ✅ |
 | `ai` | 45 | 205 | 0 | 1 | 0 | 0 | ✅ |
 | `direct-domain` | 533 | 6554 | 0 | 9 | 0 | 0 | ✅ |
@@ -58,11 +58,11 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 8 / 1 |
-| 产物 | `dist/ads.srs` — 168535 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 22819 / 13722 / 13485 |
-| 删除: 上游重复 / 被覆盖 | 9097 / 237 |
-| 匹配器 | domain=138, domain_suffix=13300, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | = 无变化 |
+| 产物 | `dist/ads.srs` — 168563 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 22815 / 13722 / 13484 |
+| 删除: 上游重复 / 被覆盖 | 9093 / 238 |
+| 匹配器 | domain=137, domain_suffix=13300, domain_keyword=24, domain_regex=1, ip_cidr=22 |
+| 与上次提交对比 | +7 / -8 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -70,7 +70,7 @@
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
 | `geosite-category-ads-all.srs` | 8252 B | 917 |
-| `adblocksingboxlite.srs` | 49357 B | 6252 |
+| `adblocksingboxlite.srs` | 49381 B | 6248 |
 | `geosite-category-social-media-!cn@ads.srs` | 260 B | 21 |
 | `geosite-category-social-media-cn@ads.srs` | 81 B | 2 |
 | `BanAD.srs` | 72023 B | 8911 |
@@ -80,6 +80,31 @@
 | `local/ads.txt` (本地手写) | - | 1 |
 
 </details>
+
+与上次相比 **移除 8 条**（前 10 条，完整见明细文件）：
+
+```
+domain	rtlog3-applog.fqnovel.com
+domain_suffix	br.tv.global.mi.com
+domain_suffix	cr.tv.global.mi.com
+domain_suffix	de.tv.global.mi.com
+domain_suffix	es.tv.global.mi.com
+domain_suffix	gocye.com
+domain_suffix	my.tv.global.mi.com
+domain_suffix	se.tv.global.mi.com
+```
+
+与上次相比 **新增 7 条**（前 10 条）：
+
+```
+domain_suffix	app.3987.com
+domain_suffix	jianyihang.com
+domain_suffix	onlinedown.net
+domain_suffix	rtlog3-applog.fqnovel.com
+domain_suffix	truly7-perferendis75.cfd
+domain_suffix	u.360.cn
+domain_suffix	watchmovies.just4umedia.com
+```
 
 ### ai
 
@@ -110,7 +135,7 @@
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 10327 / 9865 / 7096 |
 | 删除: 上游重复 / 被覆盖 | 462 / 2769 |
 | 匹配器 | domain=533, domain_suffix=6554, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +0 / -388 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
@@ -132,21 +157,6 @@
 | `bilibili2.srs` | 107 B | 4 |
 
 </details>
-
-与上次相比 **移除 388 条**（前 10 条，完整见明细文件）：
-
-```
-domain	a0.awsstatic.com
-domain	almaty-1.storage.gcore.dev
-domain	ams-nl-ping.vultr.com
-domain	ams3.digitaloceanspaces.com
-domain	ap-south-1.linodeobjects.com
-domain	ap-southeast-1.oss.aliyuncs.com
-domain	api4.ipify.org
-domain	api6.ipify.org
-domain	ash-speed.hetzner.com
-domain	assets.xboxservices.com
-```
 
 ### direct-ip
 
