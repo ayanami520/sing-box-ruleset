@@ -7,8 +7,8 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 0 | 181360 | 25046 | 12245 | 221 | 12580 | = 无变化 |
-| `ads-domain` | 派生(ads) | 0 | 181246 | 12558 | 0 | 0 | 12558 | = 无变化 |
+| `ads` | 8 | 1 | 168535 | 22819 | 9097 | 237 | 13485 | +920 / -15 |
+| `ads-domain` | 派生(ads) | 0 | 168425 | 13463 | 0 | 0 | 13463 | +920 / -15 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
 | `ai` | 1 | 0 | 2639 | 251 | 0 | 0 | 251 | = 无变化 |
 | `direct-domain` | 14 | 0 | 44780 | 10781 | 463 | 2834 | 7484 | = 无变化 |
@@ -29,8 +29,8 @@
 
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
-| `ads` | 137 | 12396 | 24 | 1 | 22 | 0 | ✅ |
-| `ads-domain` | 137 | 12396 | 24 | 1 | 0 | 0 | ✅ |
+| `ads` | 138 | 13300 | 24 | 1 | 22 | 0 | ✅ |
+| `ads-domain` | 138 | 13300 | 24 | 1 | 0 | 0 | ✅ |
 | `ads-ip` | 0 | 0 | 0 | 0 | 22 | 0 | ✅ |
 | `ai` | 45 | 205 | 0 | 1 | 0 | 0 | ✅ |
 | `direct-domain` | 921 | 6554 | 0 | 9 | 0 | 0 | ✅ |
@@ -57,12 +57,12 @@
 
 | 项 | 值 |
 |---|---|
-| 上游数 / 本地条目 | 8 / 0 |
-| 产物 | `dist/ads.srs` — 181360 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 25046 / 12801 / 12580 |
-| 删除: 上游重复 / 被覆盖 | 12245 / 221 |
-| 匹配器 | domain=137, domain_suffix=12396, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | = 无变化 |
+| 上游数 / 本地条目 | 8 / 1 |
+| 产物 | `dist/ads.srs` — 168535 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 22819 / 13722 / 13485 |
+| 删除: 上游重复 / 被覆盖 | 9097 / 237 |
+| 匹配器 | domain=138, domain_suffix=13300, domain_keyword=24, domain_regex=1, ip_cidr=22 |
+| 与上次提交对比 | +920 / -15 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -70,15 +70,46 @@
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
 | `geosite-category-ads-all.srs` | 8252 B | 917 |
-| `adblocksingboxlite.srs` | 63468 B | 8480 |
+| `adblocksingboxlite.srs` | 49357 B | 6252 |
 | `geosite-category-social-media-!cn@ads.srs` | 260 B | 21 |
 | `geosite-category-social-media-cn@ads.srs` | 81 B | 2 |
 | `BanAD.srs` | 72023 B | 8911 |
 | `BanADCompany.srs` | 1473 B | 131 |
 | `BanEasyListChina.srs` | 41484 B | 5576 |
 | `BanProgramAD.srs` | 7940 B | 1008 |
+| `local/ads.txt` (本地手写) | - | 1 |
 
 </details>
+
+与上次相比 **移除 15 条**（前 10 条，完整见明细文件）：
+
+```
+domain_suffix	a.fxltsbl.com
+domain_suffix	bd1.yidu.cc
+domain_suffix	eu-1.nebula-collector.huawei.com
+domain_suffix	global-tokenserver-la.headline.uodoo.com
+domain_suffix	m.yule.360.com
+domain_suffix	static.wjxcdn.com
+domain_suffix	ub1.job592.com
+domain_suffix	www.31d.net
+domain_suffix	www.ab7898962261.net
+domain_suffix	www.ab8965471225.net
+```
+
+与上次相比 **新增 920 条**（前 10 条）：
+
+```
+domain	erebor.douban.com
+domain_suffix	008k.com
+domain_suffix	063501.com
+domain_suffix	07353.com
+domain_suffix	0898fang.cn
+domain_suffix	1133.cc
+domain_suffix	125jia.cn
+domain_suffix	14198.com
+domain_suffix	16612.cc
+domain_suffix	191126-luna-rentisto.newsingermany.com
+```
 
 ### ai
 
@@ -116,7 +147,7 @@
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 61195 B | 9725 |
+| `geosite-cn.srs` | 61193 B | 9725 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `geosite-115.srs` | 172 B | 14 |
