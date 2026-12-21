@@ -1,0 +1,8 @@
+# 广告拦截 —— 本地手写条目
+#
+# 本文件与 sources/ads.txt 的上游合并后, 一起编译进 dist/ads.srs (并按 @split 派生 ads-domain / ads-ip)。
+# 格式: 裸值 = domain_suffix | suffix: | full: | keyword: | regex: | ip:
+# 只支持整行 # 注释, 不支持行尾注释; 值里出现空白会直接报错
+
+# 豆瓣广告域名 (AdGuard DNS filter 收录, 当前上游未覆盖)
+full:erebor.douban.com
