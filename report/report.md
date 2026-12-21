@@ -7,11 +7,11 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 1 | 168535 | 22819 | 9097 | 237 | 13485 | +920 / -15 |
-| `ads-domain` | 派生(ads) | 0 | 168425 | 13463 | 0 | 0 | 13463 | +920 / -15 |
+| `ads` | 8 | 1 | 168535 | 22819 | 9097 | 237 | 13485 | = 无变化 |
+| `ads-domain` | 派生(ads) | 0 | 168425 | 13463 | 0 | 0 | 13463 | = 无变化 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
 | `ai` | 1 | 0 | 2639 | 251 | 0 | 0 | 251 | = 无变化 |
-| `direct-domain` | 14 | 0 | 44780 | 10781 | 463 | 2834 | 7484 | = 无变化 |
+| `direct-domain` | 13 | 0 | 41134 | 10327 | 462 | 2769 | 7096 | +0 / -388 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
 | `google` | 1 | 0 | 7135 | 944 | 0 | 78 | 866 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -33,7 +33,7 @@
 | `ads-domain` | 138 | 13300 | 24 | 1 | 0 | 0 | ✅ |
 | `ads-ip` | 0 | 0 | 0 | 0 | 22 | 0 | ✅ |
 | `ai` | 45 | 205 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 921 | 6554 | 0 | 9 | 0 | 0 | ✅ |
+| `direct-domain` | 533 | 6554 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8168 | 0 | ✅ |
 | `google` | 31 | 833 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
@@ -62,7 +62,7 @@
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 22819 / 13722 / 13485 |
 | 删除: 上游重复 / 被覆盖 | 9097 / 237 |
 | 匹配器 | domain=138, domain_suffix=13300, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | +920 / -15 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -80,36 +80,6 @@
 | `local/ads.txt` (本地手写) | - | 1 |
 
 </details>
-
-与上次相比 **移除 15 条**（前 10 条，完整见明细文件）：
-
-```
-domain_suffix	a.fxltsbl.com
-domain_suffix	bd1.yidu.cc
-domain_suffix	eu-1.nebula-collector.huawei.com
-domain_suffix	global-tokenserver-la.headline.uodoo.com
-domain_suffix	m.yule.360.com
-domain_suffix	static.wjxcdn.com
-domain_suffix	ub1.job592.com
-domain_suffix	www.31d.net
-domain_suffix	www.ab7898962261.net
-domain_suffix	www.ab8965471225.net
-```
-
-与上次相比 **新增 920 条**（前 10 条）：
-
-```
-domain	erebor.douban.com
-domain_suffix	008k.com
-domain_suffix	063501.com
-domain_suffix	07353.com
-domain_suffix	0898fang.cn
-domain_suffix	1133.cc
-domain_suffix	125jia.cn
-domain_suffix	14198.com
-domain_suffix	16612.cc
-domain_suffix	191126-luna-rentisto.newsingermany.com
-```
 
 ### ai
 
@@ -135,12 +105,12 @@ domain_suffix	191126-luna-rentisto.newsingermany.com
 
 | 项 | 值 |
 |---|---|
-| 上游数 / 本地条目 | 14 / 0 |
-| 产物 | `dist/direct-domain.srs` — 44780 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10781 / 10318 / 7484 |
-| 删除: 上游重复 / 被覆盖 | 463 / 2834 |
-| 匹配器 | domain=921, domain_suffix=6554, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 上游数 / 本地条目 | 13 / 0 |
+| 产物 | `dist/direct-domain.srs` — 41134 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10327 / 9865 / 7096 |
+| 删除: 上游重复 / 被覆盖 | 462 / 2769 |
+| 匹配器 | domain=533, domain_suffix=6554, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +0 / -388 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
@@ -160,9 +130,23 @@ domain_suffix	191126-luna-rentisto.newsingermany.com
 | `bilibili-cdn.srs` | 184 B | 14 |
 | `bilibili.srs` | 463 B | 53 |
 | `bilibili2.srs` | 107 B | 4 |
-| `singbox.json` | 19907 B | 454 |
 
 </details>
+
+与上次相比 **移除 388 条**（前 10 条，完整见明细文件）：
+
+```
+domain	a0.awsstatic.com
+domain	almaty-1.storage.gcore.dev
+domain	ams-nl-ping.vultr.com
+domain	ams3.digitaloceanspaces.com
+domain	ap-south-1.linodeobjects.com
+domain	ap-southeast-1.oss.aliyuncs.com
+domain	api4.ipify.org
+domain	api6.ipify.org
+domain	ash-speed.hetzner.com
+domain	assets.xboxservices.com
+```
 
 ### direct-ip
 

@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3269 行 (dup=435, covered=2834); 提交版上限 2000 行
+# 本次共 3203 行 (dup=434, covered=2769); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -194,7 +194,6 @@ dup	domain	weather-map2.apple.com
 dup	domain	weatherkit.apple.com
 dup	domain	www.apple.com
 dup	domain	www.apple.com.edgekey.net.globalredir.akadns.net
-dup	domain	www.gstatic.com
 dup	domain	xp.apple.com
 dup	domain	xz.pphimalayanrt.com
 dup	domain_regex	.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
@@ -449,8 +448,6 @@ covered	domain	apilog-web.acfun.cn	cn
 covered	domain	app.moegirl.org.cn	cn
 covered	domain	assets1.xboxlive.cn	cn
 covered	domain	assets2.xboxlive.cn	cn
-covered	domain	bd.bcebos.com	bcebos.com
-covered	domain	bj.bcebos.com	bcebos.com
 covered	domain	blzdist-d3.necdn.leihuo.netease.com	netease.com
 covered	domain	blzdist-di.necdn.leihuo.netease.com	netease.com
 covered	domain	blzdist-hs.necdn.leihuo.netease.com	netease.com
@@ -460,56 +457,12 @@ covered	domain	blzdist-wow.necdn.leihuo.netease.com	netease.com
 covered	domain	cdn-ali.content.steamchina.com	steamchina.com
 covered	domain	cdn-qc.content.steamchina.com	steamchina.com
 covered	domain	cdn-ws.content.steamchina.com	steamchina.com
-covered	domain	cos.ap-bangkok.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-beijing.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-chengdu.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-chongqing.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-guangzhou.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-hongkong.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-jakarta.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-nanjing.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-seoul.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-shanghai.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-singapore.myqcloud.com	myqcloud.com
-covered	domain	cos.ap-tokyo.myqcloud.com	myqcloud.com
-covered	domain	cos.eu-frankfurt.myqcloud.com	myqcloud.com
-covered	domain	cos.na-ashburn.myqcloud.com	myqcloud.com
-covered	domain	cos.na-siliconvalley.myqcloud.com	myqcloud.com
-covered	domain	cos.sa-saopaulo.myqcloud.com	myqcloud.com
 covered	domain	cueme-api.quark.cn	cn
 covered	domain	dl.delivery.mp.microsoft.com	dl.delivery.mp.microsoft.com
 covered	domain	dl.steam.clngaa.com	dl.steam.clngaa.com
-covered	domain	dynamodb.cn-north-1.amazonaws.com.cn	cn
-covered	domain	dynamodb.cn-northwest-1.amazonaws.com.cn	cn
-covered	domain	ecs.af-north-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.af-south-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.ap-southeast-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.ap-southeast-2.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.ap-southeast-3.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.ap-southeast-4.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.ap-southeast-5.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-east-2.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-east-3.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-east-5.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-north-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-north-4.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-north-9.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-south-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-south-4.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.cn-southwest-2.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.la-north-2.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.la-south-2.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.me-east-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.my-kualalumpur-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.na-mexico-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.sa-brazil-1.myhuaweicloud.com	myhuaweicloud.com
-covered	domain	ecs.tr-west-1.myhuaweicloud.com	myhuaweicloud.com
 covered	domain	enrichgw.10010.com	10010.com
 covered	domain	epicgames-download1-1251447533.file.myqcloud.com	myqcloud.com
-covered	domain	fwh.bcebos.com	bcebos.com
-covered	domain	gz.bcebos.com	bcebos.com
 covered	domain	hap.10010.com	10010.com
-covered	domain	hkg.bcebos.com	bcebos.com
 covered	domain	hospital.pku.edu.cn	cn
 covered	domain	hs.wosms.cn	cn
 covered	domain	ip.gymcalc.cn	cn
@@ -539,18 +492,6 @@ covered	domain	ntp6.aliyun.com	aliyun.com
 covered	domain	ntp7.aliyun.com	aliyun.com
 covered	domain	opencloud.wostore.cn	cn
 covered	domain	opencourse.pku.edu.cn	cn
-covered	domain	oss-cn-beijing.aliyuncs.com	oss-cn-beijing.aliyuncs.com
-covered	domain	oss-cn-chengdu.aliyuncs.com	oss-cn-chengdu.aliyuncs.com
-covered	domain	oss-cn-guangzhou.aliyuncs.com	oss-cn-guangzhou.aliyuncs.com
-covered	domain	oss-cn-hangzhou.aliyuncs.com	oss-cn-hangzhou.aliyuncs.com
-covered	domain	oss-cn-heyuan.aliyuncs.com	oss-cn-heyuan.aliyuncs.com
-covered	domain	oss-cn-huhehaote.aliyuncs.com	oss-cn-huhehaote.aliyuncs.com
-covered	domain	oss-cn-nanjing.aliyuncs.com	oss-cn-nanjing.aliyuncs.com
-covered	domain	oss-cn-qingdao.aliyuncs.com	oss-cn-qingdao.aliyuncs.com
-covered	domain	oss-cn-shanghai.aliyuncs.com	oss-cn-shanghai.aliyuncs.com
-covered	domain	oss-cn-shenzhen.aliyuncs.com	oss-cn-shenzhen.aliyuncs.com
-covered	domain	oss-cn-wulanchabu.aliyuncs.com	oss-cn-wulanchabu.aliyuncs.com
-covered	domain	oss-cn-zhangjiakou.aliyuncs.com	oss-cn-zhangjiakou.aliyuncs.com
 covered	domain	p1-juejin.byteimg.com	byteimg.com
 covered	domain	p2-juejin.byteimg.com	byteimg.com
 covered	domain	p3-ad-sign.byteimg.com	byteimg.com
@@ -574,16 +515,9 @@ covered	domain	st.dl.bscstorage.net	st.dl.bscstorage.net
 covered	domain	st.dl.eccdnx.com	st.dl.eccdnx.com
 covered	domain	storage.moegirl.org.cn	cn
 covered	domain	study.163.com	163.com
-covered	domain	su.bcebos.com	bcebos.com
 covered	domain	time.amazonaws.cn	cn
 covered	domain	time.izatcloud.net	izatcloud.net
 covered	domain	tlu.dl.delivery.mp.microsoft.com	dl.delivery.mp.microsoft.com
-covered	domain	tos-ap-southeast-1.volces.com	volces.com
-covered	domain	tos-ap-southeast-3.volces.com	volces.com
-covered	domain	tos-cn-beijing.volces.com	volces.com
-covered	domain	tos-cn-guangzhou.volces.com	volces.com
-covered	domain	tos-cn-hongkong.volces.com	volces.com
-covered	domain	tos-cn-shanghai.volces.com	volces.com
 covered	domain	trts.baishancdnx.cn	cn
 covered	domain	uplaypc-s-ubisoft.cdn.ubionline.com.cn	cn
 covered	domain	v6test.ipgg.cn	cn
@@ -2005,4 +1939,70 @@ covered	domain_suffix	japps.cn	cn
 covered	domain_suffix	jd-ex.cn	cn
 covered	domain_suffix	jd-ex.com.cn	cn
 covered	domain_suffix	jd.cn	cn
-# ... 已截断: 共 3269 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+covered	domain_suffix	jd.com.cn	cn
+covered	domain_suffix	jdl.cn	cn
+covered	domain_suffix	jdl.com.cn	cn
+covered	domain_suffix	jdlike.cn	cn
+covered	domain_suffix	jetbrains.com.cn	cn
+covered	domain_suffix	jfdaily.com.cn	cn
+covered	domain_suffix	jhwan.com.cn	cn
+covered	domain_suffix	jhzq.com.cn	cn
+covered	domain_suffix	jiaoyimao.cn	cn
+covered	domain_suffix	jiemian.com.cn	cn
+covered	domain_suffix	jiguang.cn	cn
+covered	domain_suffix	jinantimes.com.cn	cn
+covered	domain_suffix	jingdonghealth.cn	cn
+covered	domain_suffix	jingjiribao.cn	cn
+covered	domain_suffix	jinjianghotels.com.cn	cn
+covered	domain_suffix	jisilu.cn	cn
+covered	domain_suffix	jjrbs.cn	cn
+covered	domain_suffix	jlc-3dp.cn	cn
+covered	domain_suffix	jlc3dp.cn	cn
+covered	domain_suffix	jlceda.cn	cn
+covered	domain_suffix	jlcgroup.cn	cn
+covered	domain_suffix	jnt-express.com.cn	cn
+covered	domain_suffix	jokecommunity.cn	cn
+covered	domain_suffix	jomocdn.cn	cn
+covered	domain_suffix	jomodns.cn	cn
+covered	domain_suffix	jpush.cn	cn
+covered	domain_suffix	jrj.com.cn	cn
+covered	domain_suffix	jrjimg.cn	cn
+covered	domain_suffix	jrzk.net.cn	cn
+covered	domain_suffix	jsctyiptv.cn	cn
+covered	domain_suffix	jsfund.cn	cn
+covered	domain_suffix	jsterp.cn	cn
+covered	domain_suffix	jsurvey.cn	cn
+covered	domain_suffix	jtexpress.cn	cn
+covered	domain_suffix	jtexpress.com.cn	cn
+covered	domain_suffix	jtfulfillment.cn	cn
+covered	domain_suffix	juejin.cn	cn
+covered	domain_suffix	juhuiwan.com.cn	cn
+covered	domain_suffix	jushuitan.cn	cn
+covered	domain_suffix	just-do-it.cn	cn
+covered	domain_suffix	jvcsmart.cn	cn
+covered	domain_suffix	jvcsmart.com.cn	cn
+covered	domain_suffix	jvoice.cn	cn
+covered	domain_suffix	jxnews.com.cn	cn
+covered	domain_suffix	jyzq.cn	cn
+covered	domain_suffix	jzt.jd.com	jd.com
+covered	domain_suffix	ka9bv.cn	cn
+covered	domain_suffix	kafan.cn	cn
+covered	domain_suffix	kaipuyun.cn	cn
+covered	domain_suffix	kaipuyun.com.cn	cn
+covered	domain_suffix	kancloud.cn	cn
+covered	domain_suffix	kaspersky.com.cn	cn
+covered	domain_suffix	kata.com.cn	cn
+covered	domain_suffix	kc9.cn	cn
+covered	domain_suffix	kdocs.cn	cn
+covered	domain_suffix	keep.com.cn	cn
+covered	domain_suffix	keke.cn	cn
+covered	domain_suffix	kemen.cn	cn
+covered	domain_suffix	kepuchina.cn	cn
+covered	domain_suffix	kf.cn	cn
+covered	domain_suffix	kfc.com.cn	cn
+covered	domain_suffix	kfomn.cn	cn
+covered	domain_suffix	kg.qq.com	qq.com
+covered	domain_suffix	kgdc.cn	cn
+covered	domain_suffix	kglink.cn	cn
+covered	domain_suffix	kgtest.cn	cn
+# ... 已截断: 共 3203 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
