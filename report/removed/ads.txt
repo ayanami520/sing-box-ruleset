@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/ads.txt (不提交, 随 CI artifact 上传)
-# 本次共 8001 行 (dup=7763, covered=238); 提交版上限 2000 行
+# 本次共 8011 行 (dup=7773, covered=238); 提交版上限 2000 行
 dup	domain	adblogger.vk.com
 dup	domain	adblogger.vk.ru
 dup	domain	ads.vk.com
@@ -925,6 +925,7 @@ dup	domain_suffix	ad-log-upload.mihoyo.com
 dup	domain_suffix	ad-log.didiglobal.com
 dup	domain_suffix	ad-plus.cn
 dup	domain_suffix	ad-pool.shiyuegame.com
+dup	domain_suffix	ad-r.soulapp.cn
 dup	domain_suffix	ad-scope.com.cn
 dup	domain_suffix	ad-sdk-config.youdao.com
 dup	domain_suffix	ad-sdk.altamob.xiaoying.co
@@ -1529,6 +1530,7 @@ dup	domain_suffix	analytics.umetrip.com.c.vedcdnlb.com
 dup	domain_suffix	analytics.vk.com
 dup	domain_suffix	analytics.wangzhanmao.com
 dup	domain_suffix	analytics.wanmei.com
+dup	domain_suffix	analytics.webproxy.idc.chinamobile.com
 dup	domain_suffix	analytics.wondershare.cc
 dup	domain_suffix	analytics.woozooo.com
 dup	domain_suffix	analytics.xdiarys.com
@@ -2003,6 +2005,4 @@ dup	domain_suffix	bncqucpia.com
 dup	domain_suffix	bnobmgl.icu
 dup	domain_suffix	boardx.huanqiu.com
 dup	domain_suffix	bobo.com
-dup	domain_suffix	bokewin.cn
-dup	domain_suffix	boost-cmp.hismarttv.com
-# ... 已截断: 共 8001 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
+# ... 已截断: 共 8011 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
