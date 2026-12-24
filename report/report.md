@@ -7,8 +7,8 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 1 | 168486 | 22810 | 9093 | 238 | 13479 | +12 / -13 |
-| `ads-domain` | 派生(ads) | 0 | 168385 | 13457 | 0 | 0 | 13457 | +12 / -13 |
+| `ads` | 8 | 1 | 168523 | 22790 | 9067 | 238 | 13485 | +12 / -6 |
+| `ads-domain` | 派生(ads) | 0 | 168421 | 13463 | 0 | 0 | 13463 | +12 / -6 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
 | `ai` | 1 | 0 | 2639 | 251 | 0 | 0 | 251 | = 无变化 |
 | `direct-domain` | 13 | 0 | 41134 | 10327 | 462 | 2769 | 7096 | = 无变化 |
@@ -29,8 +29,8 @@
 
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
-| `ads` | 137 | 13295 | 24 | 1 | 22 | 0 | ✅ |
-| `ads-domain` | 137 | 13295 | 24 | 1 | 0 | 0 | ✅ |
+| `ads` | 137 | 13301 | 24 | 1 | 22 | 0 | ✅ |
+| `ads-domain` | 137 | 13301 | 24 | 1 | 0 | 0 | ✅ |
 | `ads-ip` | 0 | 0 | 0 | 0 | 22 | 0 | ✅ |
 | `ai` | 45 | 205 | 0 | 1 | 0 | 0 | ✅ |
 | `direct-domain` | 533 | 6554 | 0 | 9 | 0 | 0 | ✅ |
@@ -58,11 +58,11 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 8 / 1 |
-| 产物 | `dist/ads.srs` — 168486 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 22810 / 13717 / 13479 |
-| 删除: 上游重复 / 被覆盖 | 9093 / 238 |
-| 匹配器 | domain=137, domain_suffix=13295, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | +12 / -13 |
+| 产物 | `dist/ads.srs` — 168523 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 22790 / 13723 / 13485 |
+| 删除: 上游重复 / 被覆盖 | 9067 / 238 |
+| 匹配器 | domain=137, domain_suffix=13301, domain_keyword=24, domain_regex=1, ip_cidr=22 |
+| 与上次提交对比 | +12 / -6 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -70,7 +70,7 @@
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
 | `geosite-category-ads-all.srs` | 8252 B | 917 |
-| `adblocksingboxlite.srs` | 49340 B | 6243 |
+| `adblocksingboxlite.srs` | 49192 B | 6223 |
 | `geosite-category-social-media-!cn@ads.srs` | 260 B | 21 |
 | `geosite-category-social-media-cn@ads.srs` | 81 B | 2 |
 | `BanAD.srs` | 72023 B | 8911 |
@@ -81,34 +81,30 @@
 
 </details>
 
-与上次相比 **移除 13 条**（前 10 条，完整见明细文件）：
+与上次相比 **移除 6 条**（前 10 条，完整见明细文件）：
 
 ```
-domain_suffix	airmb.com
-domain_suffix	huangguo-ai1.cn
-domain_suffix	huangguo-go2.cn
-domain_suffix	huangguo-go9.cn
-domain_suffix	huangguo-hub7.cn
-domain_suffix	huangguo-max10.cn
-domain_suffix	huangguo-play1.cn
-domain_suffix	huangguo-plus8.cn
-domain_suffix	huangguo-tv7.cn
-domain_suffix	iot-cn-logser.realme.com
+domain_suffix	ad688.com
+domain_suffix	bid.shanghailingye.cn
+domain_suffix	countly.ulanzistudio.com
+domain_suffix	hxgirl.cn
+domain_suffix	inland-sdklog.trtc.tencent-cloud.com
+domain_suffix	mid4.linkedin.com
 ```
 
 与上次相比 **新增 12 条**（前 10 条）：
 
 ```
-domain_suffix	collect-ca.moomoobull.com.eo.dnse2.com
-domain_suffix	collect-my.moomoobull.com.eo.dnse2.com
-domain_suffix	collect-sg.moomoobull.com.eo.dnse2.com
-domain_suffix	es.tv.global.mi.com
-domain_suffix	mm.tv.global.mi.com
-domain_suffix	my.tv.global.mi.com
-domain_suffix	sdkserver-dra.op.hicloud.com
-domain_suffix	skwmw.cn
-domain_suffix	truly5-praesentium82.cfd
-domain_suffix	truly8-ad24.cfd
+domain_suffix	codenow.cn
+domain_suffix	cr.tv.global.mi.com
+domain_suffix	eagllwin.com
+domain_suffix	hljbys.org.cn
+domain_suffix	iot-cn-logser.realme.com
+domain_suffix	penaikaucmu.net
+domain_suffix	truly1-excepturi91.cfd
+domain_suffix	truly3-enim14.cfd
+domain_suffix	truly4-aut93.cfd
+domain_suffix	truly4-modi90.cfd
 ```
 
 ### ai
@@ -147,7 +143,7 @@ domain_suffix	truly8-ad24.cfd
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 61195 B | 9725 |
+| `geosite-cn.srs` | 61196 B | 9725 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `geosite-115.srs` | 172 B | 14 |

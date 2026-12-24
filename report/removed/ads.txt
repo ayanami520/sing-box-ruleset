@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/ads.txt (不提交, 随 CI artifact 上传)
-# 本次共 8011 行 (dup=7773, covered=238); 提交版上限 2000 行
+# 本次共 7987 行 (dup=7749, covered=238); 提交版上限 2000 行
 dup	domain	adblogger.vk.com
 dup	domain	adblogger.vk.ru
 dup	domain	ads.vk.com
@@ -831,7 +831,6 @@ dup	domain_suffix	a1.bajiu.cn
 dup	domain_suffix	a1.cyyangqiguan.com
 dup	domain_suffix	a1.itc.cn
 dup	domain_suffix	a1.lshou.com
-dup	domain_suffix	a1.tbuz.com.cn
 dup	domain_suffix	a1ajfrk4i.com
 dup	domain_suffix	a2.xinhuanet.com
 dup	domain_suffix	a2pfs5k90i.com
@@ -950,7 +949,6 @@ dup	domain_suffix	ad.api.3g.tudou.com
 dup	domain_suffix	ad.api.3g.youku.com
 dup	domain_suffix	ad.api.mobile.youku.com
 dup	domain_suffix	ad.api.moji.com
-dup	domain_suffix	ad.baihemob.com
 dup	domain_suffix	ad.bignox.com
 dup	domain_suffix	ad.bn.netease.com
 dup	domain_suffix	ad.bwton.com
@@ -1670,7 +1668,6 @@ dup	domain_suffix	api.youngle.site
 dup	domain_suffix	api.youtu.qq.com
 dup	domain_suffix	api5-normal-quic-lf.ixigua.com
 dup	domain_suffix	apidns.kwd.inkuai.com
-dup	domain_suffix	apikey.map.qq.com
 dup	domain_suffix	apilog-web.acfun.cn
 dup	domain_suffix	apilog.qbb6.com
 dup	domain_suffix	apisgame.iqiyi.com
@@ -1952,7 +1949,6 @@ dup	domain_suffix	bgblsb5s6a.com
 dup	domain_suffix	bgbyvx.icu
 dup	domain_suffix	bgg.baidu.com
 dup	domain_suffix	bgverrhitahtfy.com
-dup	domain_suffix	bh3-sdk-os-static.hoyoverse.com
 dup	domain_suffix	bhaoea.cn
 dup	domain_suffix	bhhybt.icu
 dup	domain_suffix	bhwkju.vivo.com
@@ -2005,4 +2001,8 @@ dup	domain_suffix	bncqucpia.com
 dup	domain_suffix	bnobmgl.icu
 dup	domain_suffix	boardx.huanqiu.com
 dup	domain_suffix	bobo.com
-# ... 已截断: 共 8011 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
+dup	domain_suffix	bokewin.cn
+dup	domain_suffix	boost-cmp.hismarttv.com
+dup	domain_suffix	bootcdn.cn
+dup	domain_suffix	bootcss.com
+# ... 已截断: 共 7987 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
