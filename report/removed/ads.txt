@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/ads.txt (不提交, 随 CI artifact 上传)
-# 本次共 8002 行 (dup=7755, covered=247); 提交版上限 2000 行
+# 本次共 8001 行 (dup=7752, covered=249); 提交版上限 2000 行
 dup	domain	adblogger.vk.com
 dup	domain	adblogger.vk.ru
 dup	domain	ads.vk.com
@@ -1412,6 +1412,7 @@ dup	domain_suffix	aickw1c4w.com
 dup	domain_suffix	aicleaner.shouji.360.cn
 dup	domain_suffix	aidfni7yk0.com
 dup	domain_suffix	aihaoduo.cn
+dup	domain_suffix	ainb12251zh.com
 dup	domain_suffix	aiseet.aa.atianqi.com
 dup	domain_suffix	aisnj.cn
 dup	domain_suffix	aivaylaco.com
@@ -1716,6 +1717,7 @@ dup	domain_suffix	appadapi.ihuman.com
 dup	domain_suffix	appc.baidu.com
 dup	domain_suffix	appcfg.v.qq.com
 dup	domain_suffix	appconf.heytapdownload.com
+dup	domain_suffix	appdriver.cn
 dup	domain_suffix	appgiftwall.oss-us-west-1.aliyuncs.com
 dup	domain_suffix	apple.www.letv.com
 dup	domain_suffix	applk.cn
@@ -1793,7 +1795,6 @@ dup	domain_suffix	aspwg.cn
 dup	domain_suffix	asrxwyud2.com
 dup	domain_suffix	assp.sohu.com
 dup	domain_suffix	asy76rvai.com
-dup	domain_suffix	asyn.cn
 dup	domain_suffix	at-af.outfit7.com
 dup	domain_suffix	at3.doubanio.com
 dup	domain_suffix	at32jaers.com
@@ -2004,5 +2005,4 @@ dup	domain_suffix	bncqucpia.com
 dup	domain_suffix	bnobmgl.icu
 dup	domain_suffix	boardx.huanqiu.com
 dup	domain_suffix	bobo.com
-dup	domain_suffix	bokewin.cn
-# ... 已截断: 共 8002 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
+# ... 已截断: 共 8001 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
