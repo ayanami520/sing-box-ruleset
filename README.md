@@ -37,13 +37,13 @@ report/           # 构建报告（由 CI 自动提交，见下文）
 
 | 产物 | 路由器 `rule_set` tag | 上游 | 路由动作 |
 |---|---|---|---|
-| `dist/direct-domain.srs` | `direct-domain` | SagerNet: `geosite-cn`/`category-pt`/`game-platforms-download@cn` + lyc8503: `115` + MetaCubeX: `apple-cn`/`apple-music@cn`/`aws-cn`/`bilibili`/`bilibili2`/`bilibili-cdn` | `direct` |
+| `dist/direct-domain.srs` | `direct-domain` | SagerNet: `geosite-cn`/`category-pt`/`game-platforms-download@cn` + MetaCubeX: `115`/`netdisk-cn`/`social-media-cn`/`speedtest@cn`/`apple-cn`/`apple-music@cn`/`aws-cn`/`bilibili`/`bilibili2`/`bilibili-cdn` | `direct` |
 | `dist/direct-ip.srs` | `direct-ip` | `geoip-cn` | `direct` |
 | `dist/ads.srs` | `ads` | `geosite-category-ads-all` | `block`（`action: reject`）|
 | `dist/ai.srs` | **`AI`**（注意大写）| `geosite-category-ai-!cn` | → selector `AI` |
 | `dist/google.srs` | **`Google`**（注意大写）| `geosite-google` | → selector `Google` |
 | `dist/tailscale.srs` | `tailscale` | `geosite-tailscale` | `direct`（否则 Tailscale 打洞端点会变成节点 IP）|
-| `dist/us.srs` | `us` | lyc8503: `18comic` + `local/us.txt` | → `US` 分组 |
+| `dist/us.srs` | `us` | MetaCubeX: `18comic` + `local/us.txt` | → `US` 分组 |
 | `dist/youtube.srs` | **`Youtube`**（注意大写）| SagerNet: `geosite-youtube` | → selector `Youtube`（**规则必须排在 `Google` 之前**，见下）|
 | `dist/twitter.srs` | **`Twitter`**（注意大写）| SagerNet: `geosite-twitter` | → selector `Twitter`（**规则必须排在 `us` 之前**，否则被 `us` 抢走）|
 | `dist/steam-cn.srs` | **`Steam-cn`** | SagerNet: `geosite-steam@cn` + `local/steam-cn.txt` | → selector `Steam-cn`（默认 `direct`）；⚠️ **必须配 DNS → `dns-china`**，否则下载仍拿境外 CDN |
@@ -141,7 +141,7 @@ sources/us.txt ┘
 
 ```
 # >>> picks:auto  (以下由 picks/picks.json 自动生成, 请勿手改)
-https://raw.githubusercontent.com/lyc8503/sing-box-rules/rule-set-geosite/geosite-115.srs
+https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/115.srs
 # <<< picks:auto
 ```
 
@@ -352,8 +352,7 @@ direct-domain: 原始 9752 → 去重 9441 → 覆盖删除 2588 → 最终 6853
 |---|---|---|
 | [SagerNet/sing-geosite](https://github.com/SagerNet/sing-geosite) | `cn` / `ads` / `google` / `ai` / `pt` / `tailscale` / 游戏平台国内 CDN | GPL-3.0 |
 | [SagerNet/sing-geoip](https://github.com/SagerNet/sing-geoip) | `geoip-cn` | GPL-3.0 |
-| [lyc8503/sing-box-rules](https://github.com/lyc8503/sing-box-rules) | `115` / `netdisk-cn` / `social-media-cn` / `speedtest@cn` / `18comic` 等 | 未附许可证文件；其数据移植自 [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) |
-| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | Apple 中国区 / Apple Music CN / AWS CN / bilibili 系列 | 未附许可证文件 |
+| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) | `115` / `netdisk-cn` / `social-media-cn` / `speedtest@cn` / `18comic` / 社媒广告 / Apple 中国区 / Apple Music CN / AWS CN / bilibili 系列 | 未附许可证文件 |
 | [217heidai/adblockfilters](https://github.com/217heidai/adblockfilters) | 去广告增强（`adblocksingboxlite`） | GPL |
 
 还有两个「上游的上游」同样应当被提及：
