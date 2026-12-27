@@ -7,11 +7,11 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 1 | 168606 | 22831 | 9095 | 249 | 13487 | +9 / -23 |
-| `ads-domain` | 派生(ads) | 0 | 168496 | 13465 | 0 | 0 | 13465 | +9 / -23 |
+| `ads` | 8 | 1 | 168586 | 22830 | 9094 | 249 | 13487 | = 无变化 |
+| `ads-domain` | 派生(ads) | 0 | 168472 | 13465 | 0 | 0 | 13465 | = 无变化 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
 | `ai` | 1 | 0 | 2662 | 254 | 0 | 0 | 254 | = 无变化 |
-| `direct-domain` | 13 | 0 | 41252 | 10389 | 518 | 2775 | 7096 | +7 / -7 |
+| `direct-domain` | 13 | 0 | 41252 | 10389 | 518 | 2775 | 7096 | = 无变化 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
 | `google` | 1 | 0 | 7171 | 945 | 0 | 78 | 867 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
@@ -58,11 +58,11 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 8 / 1 |
-| 产物 | `dist/ads.srs` — 168606 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 22831 / 13736 / 13487 |
-| 删除: 上游重复 / 被覆盖 | 9095 / 249 |
+| 产物 | `dist/ads.srs` — 168586 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 22830 / 13736 / 13487 |
+| 删除: 上游重复 / 被覆盖 | 9094 / 249 |
 | 匹配器 | domain=137, domain_suffix=13303, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | +9 / -23 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -70,7 +70,7 @@
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
 | `geosite-category-ads-all.srs` | 8252 B | 917 |
-| `adblocksingboxlite.srs` | 49150 B | 6240 |
+| `adblocksingboxlite.srs` | 49118 B | 6239 |
 | `category-social-media-!cn@ads.srs` | 241 B | 21 |
 | `category-social-media-cn@ads.srs` | 270 B | 26 |
 | `BanAD.srs` | 72023 B | 8911 |
@@ -80,35 +80,6 @@
 | `local/ads.txt` (本地手写) | - | 1 |
 
 </details>
-
-与上次相比 **移除 23 条**（前 10 条，完整见明细文件）：
-
-```
-domain_suffix	191126-luna-rentisto.newsingermany.com
-domain_suffix	auroramerchs.shop
-domain_suffix	bth-inmotion-relay-dp0gttidu72m.edgeone.dev
-domain_suffix	coletelor-fancorier.my
-domain_suffix	dealmart-eu.shop
-domain_suffix	fedexexpressworldwide-dppndrdvej54.edgeone.dev
-domain_suffix	jiayuwl.com
-domain_suffix	logical-azure-prshdbmj.edgeone.dev
-domain_suffix	outlookdformocummentorder-dpd1m72zp826.edgeone.dev
-domain_suffix	rdghjhktgn-dprbztzfr2ic.edgeone.dev
-```
-
-与上次相比 **新增 9 条**（前 10 条）：
-
-```
-domain_suffix	ad.nbxskeji.com
-domain_suffix	axzrtlk.bond
-domain_suffix	brynvalorque-uk.com
-domain_suffix	ceoerap.click
-domain_suffix	index-lic-dp0yrbvzncv7.edgeone.dev
-domain_suffix	sdk-adx.shanghailingye.cn
-domain_suffix	sentry.grtcloud.net
-domain_suffix	ulog-sdk.ksapisrv.com
-domain_suffix	union.eff.qq.com
-```
 
 ### ai
 
@@ -139,7 +110,7 @@ domain_suffix	union.eff.qq.com
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 10389 / 9871 / 7096 |
 | 删除: 上游重复 / 被覆盖 | 518 / 2775 |
 | 匹配器 | domain=529, domain_suffix=6558, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +7 / -7 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
@@ -161,30 +132,6 @@ domain_suffix	union.eff.qq.com
 | `bilibili2.srs` | 107 B | 4 |
 
 </details>
-
-与上次相比 **移除 7 条**（前 10 条，完整见明细文件）：
-
-```
-domain	recaptcha-cn.net
-domain	recaptcha.net
-domain	www.recaptcha-cn.net
-domain	www.recaptcha.net
-domain_suffix	.sina
-domain_suffix	.weibo
-domain_suffix	.xn--9krt00a
-```
-
-与上次相比 **新增 7 条**（前 10 条）：
-
-```
-domain_suffix	geevisit.com
-domain_suffix	gsensebot.com
-domain_suffix	recaptcha-cn.net
-domain_suffix	recaptcha.net
-domain_suffix	sina
-domain_suffix	weibo
-domain_suffix	xn--9krt00a
-```
 
 ### direct-ip
 
