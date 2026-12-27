@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/ads.txt (不提交, 随 CI artifact 上传)
-# 本次共 8001 行 (dup=7752, covered=249); 提交版上限 2000 行
+# 本次共 8008 行 (dup=7759, covered=249); 提交版上限 2000 行
 dup	domain	adblogger.vk.com
 dup	domain	adblogger.vk.ru
 dup	domain	ads.vk.com
@@ -1096,6 +1096,7 @@ dup	domain_suffix	adimage.bwton.com
 dup	domain_suffix	adimg.163.com
 dup	domain_suffix	adimg.liba.com
 dup	domain_suffix	adimg.mobile.sina.cn
+dup	domain_suffix	adimg.uve.weibo.com
 dup	domain_suffix	adinall.com
 dup	domain_suffix	adintl.cn
 dup	domain_suffix	adiy42o0w.com
@@ -1795,6 +1796,7 @@ dup	domain_suffix	aspwg.cn
 dup	domain_suffix	asrxwyud2.com
 dup	domain_suffix	assp.sohu.com
 dup	domain_suffix	asy76rvai.com
+dup	domain_suffix	asyn.cn
 dup	domain_suffix	at-af.outfit7.com
 dup	domain_suffix	at3.doubanio.com
 dup	domain_suffix	at32jaers.com
@@ -1972,6 +1974,7 @@ dup	domain_suffix	bio39rx7p0.com
 dup	domain_suffix	biqubao.com
 dup	domain_suffix	biuisz9ss.com
 dup	domain_suffix	biz.gexing.com
+dup	domain_suffix	biz.weibo.com
 dup	domain_suffix	biz5.sandai.net
 dup	domain_suffix	bj.ad.track.66mobi.com
 dup	domain_suffix	bj8g3fso1i.com
@@ -2002,7 +2005,4 @@ dup	domain_suffix	bmjs.xzw.com
 dup	domain_suffix	bmzzojmzu.com
 dup	domain_suffix	bn067lnkrb.com
 dup	domain_suffix	bncqucpia.com
-dup	domain_suffix	bnobmgl.icu
-dup	domain_suffix	boardx.huanqiu.com
-dup	domain_suffix	bobo.com
-# ... 已截断: 共 8001 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
+# ... 已截断: 共 8008 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)

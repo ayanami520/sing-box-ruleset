@@ -7,18 +7,18 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 1 | 168513 | 22820 | 9070 | 249 | 13501 | +8 / -5 |
-| `ads-domain` | 派生(ads) | 0 | 168407 | 13479 | 0 | 0 | 13479 | +8 / -5 |
+| `ads` | 8 | 1 | 168606 | 22831 | 9095 | 249 | 13487 | +9 / -23 |
+| `ads-domain` | 派生(ads) | 0 | 168496 | 13465 | 0 | 0 | 13465 | +9 / -23 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
 | `ai` | 1 | 0 | 2662 | 254 | 0 | 0 | 254 | = 无变化 |
-| `direct-domain` | 13 | 0 | 41134 | 10327 | 462 | 2769 | 7096 | = 无变化 |
+| `direct-domain` | 13 | 0 | 41252 | 10389 | 518 | 2775 | 7096 | +7 / -7 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
 | `google` | 1 | 0 | 7171 | 945 | 0 | 78 | 867 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
 | `steam-proxy` | 0 | 38 | 460 | 38 | 0 | 0 | 38 | = 无变化 |
 | `tailscale` | 1 | 0 | 80 | 3 | 0 | 0 | 3 | = 无变化 |
 | `twitter` | 1 | 0 | 315 | 24 | 0 | 0 | 24 | = 无变化 |
-| `us` | 1 | 8 | 714 | 60 | 0 | 0 | 60 | = 无变化 |
+| `us` | 1 | 8 | 667 | 60 | 0 | 0 | 60 | = 无变化 |
 | `youtube` | 1 | 0 | 1310 | 179 | 0 | 1 | 178 | = 无变化 |
 
 - `原始条目` = 各上游条目直接相加（`local/` 手写条目也算在内，含重复）；`最终条目` 才是写进 `.srs` 的条数。
@@ -29,11 +29,11 @@
 
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
-| `ads` | 137 | 13317 | 24 | 1 | 22 | 0 | ✅ |
-| `ads-domain` | 137 | 13317 | 24 | 1 | 0 | 0 | ✅ |
+| `ads` | 137 | 13303 | 24 | 1 | 22 | 0 | ✅ |
+| `ads-domain` | 137 | 13303 | 24 | 1 | 0 | 0 | ✅ |
 | `ads-ip` | 0 | 0 | 0 | 0 | 22 | 0 | ✅ |
 | `ai` | 54 | 199 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 533 | 6554 | 0 | 9 | 0 | 0 | ✅ |
+| `direct-domain` | 529 | 6558 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8168 | 0 | ✅ |
 | `google` | 31 | 834 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
@@ -58,11 +58,11 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 8 / 1 |
-| 产物 | `dist/ads.srs` — 168513 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 22820 / 13750 / 13501 |
-| 删除: 上游重复 / 被覆盖 | 9070 / 249 |
-| 匹配器 | domain=137, domain_suffix=13317, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | +8 / -5 |
+| 产物 | `dist/ads.srs` — 168606 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 22831 / 13736 / 13487 |
+| 删除: 上游重复 / 被覆盖 | 9095 / 249 |
+| 匹配器 | domain=137, domain_suffix=13303, domain_keyword=24, domain_regex=1, ip_cidr=22 |
+| 与上次提交对比 | +9 / -23 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -70,9 +70,9 @@
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
 | `geosite-category-ads-all.srs` | 8252 B | 917 |
-| `adblocksingboxlite.srs` | 49472 B | 6253 |
-| `geosite-category-social-media-!cn@ads.srs` | 260 B | 21 |
-| `geosite-category-social-media-cn@ads.srs` | 81 B | 2 |
+| `adblocksingboxlite.srs` | 49150 B | 6240 |
+| `category-social-media-!cn@ads.srs` | 241 B | 21 |
+| `category-social-media-cn@ads.srs` | 270 B | 26 |
 | `BanAD.srs` | 72023 B | 8911 |
 | `BanADCompany.srs` | 1473 B | 131 |
 | `BanEasyListChina.srs` | 41484 B | 5576 |
@@ -81,27 +81,33 @@
 
 </details>
 
-与上次相比 **移除 5 条**（前 10 条，完整见明细文件）：
+与上次相比 **移除 23 条**（前 10 条，完整见明细文件）：
 
 ```
-domain_suffix	5566333.cn
-domain_suffix	ceroppse.click
-domain_suffix	happybao.com.cn
-domain_suffix	skwmw.cn
-domain_suffix	xtwjx.cn
+domain_suffix	191126-luna-rentisto.newsingermany.com
+domain_suffix	auroramerchs.shop
+domain_suffix	bth-inmotion-relay-dp0gttidu72m.edgeone.dev
+domain_suffix	coletelor-fancorier.my
+domain_suffix	dealmart-eu.shop
+domain_suffix	fedexexpressworldwide-dppndrdvej54.edgeone.dev
+domain_suffix	jiayuwl.com
+domain_suffix	logical-azure-prshdbmj.edgeone.dev
+domain_suffix	outlookdformocummentorder-dpd1m72zp826.edgeone.dev
+domain_suffix	rdghjhktgn-dprbztzfr2ic.edgeone.dev
 ```
 
-与上次相比 **新增 8 条**（前 10 条）：
+与上次相比 **新增 9 条**（前 10 条）：
 
 ```
-domain_suffix	ad.linkedin.com
-domain_suffix	img.starpc.cn
-domain_suffix	medad.med.wanfangdata.com.cn
-domain_suffix	oeazxrs.bond
-domain_suffix	pigewang.com.cn
-domain_suffix	rtcxzso.bond
-domain_suffix	vrfgtsd.bond
-domain_suffix	wangbiaowangzhan.cn
+domain_suffix	ad.nbxskeji.com
+domain_suffix	axzrtlk.bond
+domain_suffix	brynvalorque-uk.com
+domain_suffix	ceoerap.click
+domain_suffix	index-lic-dp0yrbvzncv7.edgeone.dev
+domain_suffix	sdk-adx.shanghailingye.cn
+domain_suffix	sentry.grtcloud.net
+domain_suffix	ulog-sdk.ksapisrv.com
+domain_suffix	union.eff.qq.com
 ```
 
 ### ai
@@ -129,24 +135,24 @@ domain_suffix	wangbiaowangzhan.cn
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 13 / 0 |
-| 产物 | `dist/direct-domain.srs` — 41134 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10327 / 9865 / 7096 |
-| 删除: 上游重复 / 被覆盖 | 462 / 2769 |
-| 匹配器 | domain=533, domain_suffix=6554, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | = 无变化 |
+| 产物 | `dist/direct-domain.srs` — 41252 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10389 / 9871 / 7096 |
+| 删除: 上游重复 / 被覆盖 | 518 / 2775 |
+| 匹配器 | domain=529, domain_suffix=6558, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +7 / -7 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 61195 B | 9725 |
+| `geosite-cn.srs` | 61276 B | 9728 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
-| `geosite-115.srs` | 172 B | 14 |
-| `geosite-category-netdisk-cn.srs` | 770 B | 91 |
-| `geosite-category-social-media-cn.srs` | 541 B | 57 |
-| `geosite-category-speedtest@cn.srs` | 246 B | 18 |
+| `115.srs` | 154 B | 14 |
+| `category-netdisk-cn.srs` | 675 B | 90 |
+| `category-social-media-cn.srs` | 864 B | 117 |
+| `category-speedtest@cn.srs` | 220 B | 18 |
 | `apple-cn.srs` | 1306 B | 165 |
 | `apple-music@cn.srs` | 129 B | 8 |
 | `aws-cn.srs` | 394 B | 28 |
@@ -155,6 +161,30 @@ domain_suffix	wangbiaowangzhan.cn
 | `bilibili2.srs` | 107 B | 4 |
 
 </details>
+
+与上次相比 **移除 7 条**（前 10 条，完整见明细文件）：
+
+```
+domain	recaptcha-cn.net
+domain	recaptcha.net
+domain	www.recaptcha-cn.net
+domain	www.recaptcha.net
+domain_suffix	.sina
+domain_suffix	.weibo
+domain_suffix	.xn--9krt00a
+```
+
+与上次相比 **新增 7 条**（前 10 条）：
+
+```
+domain_suffix	geevisit.com
+domain_suffix	gsensebot.com
+domain_suffix	recaptcha-cn.net
+domain_suffix	recaptcha.net
+domain_suffix	sina
+domain_suffix	weibo
+domain_suffix	xn--9krt00a
+```
 
 ### direct-ip
 
@@ -282,7 +312,7 @@ domain_suffix	wangbiaowangzhan.cn
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 1 / 8 |
-| 产物 | `dist/us.srs` — 714 B |
+| 产物 | `dist/us.srs` — 667 B |
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 60 / 60 / 60 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=0, domain_suffix=59, domain_keyword=1, domain_regex=0, ip_cidr=0 |
@@ -293,7 +323,7 @@ domain_suffix	wangbiaowangzhan.cn
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-18comic.srs` | 621 B | 52 |
+| `18comic.srs` | 580 B | 52 |
 | `local/us.txt` (本地手写) | - | 8 |
 
 </details>

@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3203 行 (dup=434, covered=2769); 提交版上限 2000 行
+# 本次共 3265 行 (dup=490, covered=2775); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -224,11 +224,18 @@ dup	domain_suffix	123957.com
 dup	domain_suffix	123pan.cn
 dup	domain_suffix	123pan.com
 dup	domain_suffix	123panpay.com
+dup	domain_suffix	97973.com
 dup	domain_suffix	a2z.org.cn
 dup	domain_suffix	acg.tv
 dup	domain_suffix	acgvideo.com
-dup	domain_suffix	alicloudccp.com
+dup	domain_suffix	ad.sina.com.cn
+dup	domain_suffix	ad.us.sinaimg.cn
+dup	domain_suffix	adbox.sina.com.cn
+dup	domain_suffix	adimg.mobile.sina.cn
+dup	domain_suffix	adimg.uve.weibo.com
+dup	domain_suffix	ads.sina.com
 dup	domain_suffix	alipan.com
+dup	domain_suffix	alitui.weibo.com
 dup	domain_suffix	aliyundrive.cloud
 dup	domain_suffix	aliyundrive.com
 dup	domain_suffix	aliyundrive.net
@@ -248,6 +255,7 @@ dup	domain_suffix	anitama.cn
 dup	domain_suffix	anitama.net
 dup	domain_suffix	anxia.com
 dup	domain_suffix	asfiovnxocqpcry.com.cn
+dup	domain_suffix	askdiandian.com
 dup	domain_suffix	aws-border.cn
 dup	domain_suffix	aws-icp-domain-manager.cn
 dup	domain_suffix	awsapps.cn
@@ -256,6 +264,7 @@ dup	domain_suffix	awsstatic.cn
 dup	domain_suffix	b23.tv
 dup	domain_suffix	baidupan.com
 dup	domain_suffix	baihe.com
+dup	domain_suffix	beacon.sina.com.cn
 dup	domain_suffix	bigfun.cn
 dup	domain_suffix	bigfunapp.cn
 dup	domain_suffix	bili22.cn
@@ -288,7 +297,10 @@ dup	domain_suffix	biliimg.com
 dup	domain_suffix	bilivideo.cn
 dup	domain_suffix	bilivideo.com
 dup	domain_suffix	bilivideo.net
+dup	domain_suffix	biz.weibo.com
 dup	domain_suffix	c-t.work
+dup	domain_suffix	click.uve.mobile.sina.cn
+dup	domain_suffix	click.uve.weibo.com
 dup	domain_suffix	cloud.189.cn
 dup	domain_suffix	cloudfront-cn.net
 dup	domain_suffix	cloudfront-test.cn
@@ -303,6 +315,7 @@ dup	domain_suffix	crash2.zhihu.com
 dup	domain_suffix	ctfile.com
 dup	domain_suffix	dandan818.com
 dup	domain_suffix	dandanvoice.com
+dup	domain_suffix	diandianlife.top
 dup	domain_suffix	douban.com
 dup	domain_suffix	douban.fm
 dup	domain_suffix	doubanio.com
@@ -331,6 +344,7 @@ dup	domain_suffix	jiayuan.com
 dup	domain_suffix	jike.city
 dup	domain_suffix	jikecdn.com
 dup	domain_suffix	jyimg.com
+dup	domain_suffix	krcom.cn
 dup	domain_suffix	laiyagushi.com
 dup	domain_suffix	lanosso.com
 dup	domain_suffix	lanrar.com
@@ -357,6 +371,9 @@ dup	domain_suffix	lanzouw.com
 dup	domain_suffix	lanzoux.com
 dup	domain_suffix	lanzouy.com
 dup	domain_suffix	lanzov.com
+dup	domain_suffix	log.mix.sina.com.cn
+dup	domain_suffix	log.sina.cn
+dup	domain_suffix	log2.sina.cn
 dup	domain_suffix	maimai.cn
 dup	domain_suffix	maoer.com
 dup	domain_suffix	maoercdn.com
@@ -364,6 +381,7 @@ dup	domain_suffix	meipian.cn
 dup	domain_suffix	meipian.me
 dup	domain_suffix	mincdn.com
 dup	domain_suffix	missevan.com
+dup	domain_suffix	mixer.sina.cn
 dup	domain_suffix	momocdn.com
 dup	domain_suffix	nwcdcloud.cn
 dup	domain_suffix	nwcdcloud.com.cn
@@ -371,18 +389,38 @@ dup	domain_suffix	nwcddns.cn
 dup	domain_suffix	nwcdinfosec.cn
 dup	domain_suffix	okjike.com
 dup	domain_suffix	okjk.co
+dup	domain_suffix	p4p.sina.com.cn
 dup	domain_suffix	pan.baidu.com
 dup	domain_suffix	pan.quark.cn
 dup	domain_suffix	pan.xunlei.com
+dup	domain_suffix	picself.cn
 dup	domain_suffix	procg.cn
 dup	domain_suffix	qianliaowang.com
 dup	domain_suffix	qlchat.com
+dup	domain_suffix	redelight.cn
+dup	domain_suffix	rnote.com
 dup	domain_suffix	route53.cn
+dup	domain_suffix	rs.sinajs.cn
 dup	domain_suffix	ruguoapp.com
+dup	domain_suffix	sa.sina.cn
 dup	domain_suffix	sagemaker.com.cn
+dup	domain_suffix	sbeacon.sina.com.cn
+dup	domain_suffix	sdkclick.mobile.sina.cn
 dup	domain_suffix	share123.top
 dup	domain_suffix	shihuo.cn
 dup	domain_suffix	shihuocdn.cn
+dup	domain_suffix	sina.cn
+dup	domain_suffix	sina.com
+dup	domain_suffix	sina.com.cn
+dup	domain_suffix	sina.net
+dup	domain_suffix	sinaapp.com
+dup	domain_suffix	sinaedge.com
+dup	domain_suffix	sinaimg.cn
+dup	domain_suffix	sinaimg.com
+dup	domain_suffix	sinajs.cn
+dup	domain_suffix	sinajs.com
+dup	domain_suffix	slog.sina.cn
+dup	domain_suffix	slog.sina.com.cn
 dup	domain_suffix	soulapp.cn
 dup	domain_suffix	speed.neu6.edu.cn
 dup	domain_suffix	speed.nju.edu.cn
@@ -396,6 +434,7 @@ dup	domain_suffix	speedtest.shu.edu.cn
 dup	domain_suffix	speedtest.xaut.edu.cn
 dup	domain_suffix	speedtest6.shu.edu.cn
 dup	domain_suffix	sq.cc
+dup	domain_suffix	t.cn
 dup	domain_suffix	tancdn.com
 dup	domain_suffix	tantanapp.com
 dup	domain_suffix	taou.com
@@ -409,9 +448,20 @@ dup	domain_suffix	uboxs.com
 dup	domain_suffix	uneed.com
 dup	domain_suffix	uneedx.com
 dup	domain_suffix	updream.cn
+dup	domain_suffix	videoself.cn
 dup	domain_suffix	vipbaihe.com
 dup	domain_suffix	vzuu.com
 dup	domain_suffix	wangsuceshi.bmcx.com
+dup	domain_suffix	wapwbclick.mobile.sina.cn
+dup	domain_suffix	wbclick.mobile.sina.cn
+dup	domain_suffix	wbimg.cn
+dup	domain_suffix	wbimg.com
+dup	domain_suffix	wcdn.cn
+dup	domain_suffix	weibo.cn
+dup	domain_suffix	weibo.com
+dup	domain_suffix	weibo.com.cn
+dup	domain_suffix	weibocdn.com
+dup	domain_suffix	weibopay.com
 dup	domain_suffix	weiyun.com
 dup	domain_suffix	wenshushu.cn
 dup	domain_suffix	wenshushu.com
@@ -426,7 +476,13 @@ dup	domain_suffix	wss.pet
 dup	domain_suffix	wss.show
 dup	domain_suffix	wss.zone
 dup	domain_suffix	wss1.cn
+dup	domain_suffix	xhaiwai.com
+dup	domain_suffix	xhscdn.com
+dup	domain_suffix	xhscdn.net
+dup	domain_suffix	xhslink.com
+dup	domain_suffix	xhsrcdn.com
 dup	domain_suffix	xiaochuankeji.cn
+dup	domain_suffix	xiaohongshu.com
 dup	domain_suffix	xnfz.seu.edu.cn
 dup	domain_suffix	yo9.com
 dup	domain_suffix	yun.139.com
@@ -524,7 +580,12 @@ covered	domain	v6test.ipgg.cn	cn
 covered	domain	whois.pconline.com.cn	cn
 covered	domain	wlog.kuaishou.com	kuaishou.com
 covered	domain	www.entrust.cn	cn
+covered	domain	www.recaptcha-cn.net	recaptcha-cn.net
+covered	domain	www.recaptcha.net	recaptcha.net
 covered	domain	ykimg.alicdn.com	alicdn.com
+covered	domain_suffix	.sina	sina
+covered	domain_suffix	.weibo	weibo
+covered	domain_suffix	.xn--9krt00a	xn--9krt00a
 covered	domain_suffix	0033.cn	cn
 covered	domain_suffix	10010.com.cn	cn
 covered	domain_suffix	10044.cn	cn
@@ -1147,6 +1208,7 @@ covered	domain_suffix	cftest5.cn	cn
 covered	domain_suffix	cftest6.cn	cn
 covered	domain_suffix	cgbchina.com.cn	cn
 covered	domain_suffix	cgigc.com.cn	cn
+covered	domain_suffix	challenges.cloudflare-cn.com	cloudflare-cn.com
 covered	domain_suffix	chatdrama.cn	cn
 covered	domain_suffix	chatglm.cn	cn
 covered	domain_suffix	chatqidian.cn	cn
@@ -1943,66 +2005,4 @@ covered	domain_suffix	jd.com.cn	cn
 covered	domain_suffix	jdl.cn	cn
 covered	domain_suffix	jdl.com.cn	cn
 covered	domain_suffix	jdlike.cn	cn
-covered	domain_suffix	jetbrains.com.cn	cn
-covered	domain_suffix	jfdaily.com.cn	cn
-covered	domain_suffix	jhwan.com.cn	cn
-covered	domain_suffix	jhzq.com.cn	cn
-covered	domain_suffix	jiaoyimao.cn	cn
-covered	domain_suffix	jiemian.com.cn	cn
-covered	domain_suffix	jiguang.cn	cn
-covered	domain_suffix	jinantimes.com.cn	cn
-covered	domain_suffix	jingdonghealth.cn	cn
-covered	domain_suffix	jingjiribao.cn	cn
-covered	domain_suffix	jinjianghotels.com.cn	cn
-covered	domain_suffix	jisilu.cn	cn
-covered	domain_suffix	jjrbs.cn	cn
-covered	domain_suffix	jlc-3dp.cn	cn
-covered	domain_suffix	jlc3dp.cn	cn
-covered	domain_suffix	jlceda.cn	cn
-covered	domain_suffix	jlcgroup.cn	cn
-covered	domain_suffix	jnt-express.com.cn	cn
-covered	domain_suffix	jokecommunity.cn	cn
-covered	domain_suffix	jomocdn.cn	cn
-covered	domain_suffix	jomodns.cn	cn
-covered	domain_suffix	jpush.cn	cn
-covered	domain_suffix	jrj.com.cn	cn
-covered	domain_suffix	jrjimg.cn	cn
-covered	domain_suffix	jrzk.net.cn	cn
-covered	domain_suffix	jsctyiptv.cn	cn
-covered	domain_suffix	jsfund.cn	cn
-covered	domain_suffix	jsterp.cn	cn
-covered	domain_suffix	jsurvey.cn	cn
-covered	domain_suffix	jtexpress.cn	cn
-covered	domain_suffix	jtexpress.com.cn	cn
-covered	domain_suffix	jtfulfillment.cn	cn
-covered	domain_suffix	juejin.cn	cn
-covered	domain_suffix	juhuiwan.com.cn	cn
-covered	domain_suffix	jushuitan.cn	cn
-covered	domain_suffix	just-do-it.cn	cn
-covered	domain_suffix	jvcsmart.cn	cn
-covered	domain_suffix	jvcsmart.com.cn	cn
-covered	domain_suffix	jvoice.cn	cn
-covered	domain_suffix	jxnews.com.cn	cn
-covered	domain_suffix	jyzq.cn	cn
-covered	domain_suffix	jzt.jd.com	jd.com
-covered	domain_suffix	ka9bv.cn	cn
-covered	domain_suffix	kafan.cn	cn
-covered	domain_suffix	kaipuyun.cn	cn
-covered	domain_suffix	kaipuyun.com.cn	cn
-covered	domain_suffix	kancloud.cn	cn
-covered	domain_suffix	kaspersky.com.cn	cn
-covered	domain_suffix	kata.com.cn	cn
-covered	domain_suffix	kc9.cn	cn
-covered	domain_suffix	kdocs.cn	cn
-covered	domain_suffix	keep.com.cn	cn
-covered	domain_suffix	keke.cn	cn
-covered	domain_suffix	kemen.cn	cn
-covered	domain_suffix	kepuchina.cn	cn
-covered	domain_suffix	kf.cn	cn
-covered	domain_suffix	kfc.com.cn	cn
-covered	domain_suffix	kfomn.cn	cn
-covered	domain_suffix	kg.qq.com	qq.com
-covered	domain_suffix	kgdc.cn	cn
-covered	domain_suffix	kglink.cn	cn
-covered	domain_suffix	kgtest.cn	cn
-# ... 已截断: 共 3203 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+# ... 已截断: 共 3265 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
