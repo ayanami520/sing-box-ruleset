@@ -7,8 +7,8 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 1 | 168586 | 22830 | 9094 | 249 | 13487 | = 无变化 |
-| `ads-domain` | 派生(ads) | 0 | 168472 | 13465 | 0 | 0 | 13465 | = 无变化 |
+| `ads` | 8 | 1 | 168652 | 22846 | 9090 | 249 | 13507 | +28 / -8 |
+| `ads-domain` | 派生(ads) | 0 | 168544 | 13485 | 0 | 0 | 13485 | +28 / -8 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
 | `ai` | 1 | 0 | 2662 | 254 | 0 | 0 | 254 | = 无变化 |
 | `direct-domain` | 13 | 0 | 41252 | 10389 | 518 | 2775 | 7096 | = 无变化 |
@@ -29,8 +29,8 @@
 
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
-| `ads` | 137 | 13303 | 24 | 1 | 22 | 0 | ✅ |
-| `ads-domain` | 137 | 13303 | 24 | 1 | 0 | 0 | ✅ |
+| `ads` | 137 | 13323 | 24 | 1 | 22 | 0 | ✅ |
+| `ads-domain` | 137 | 13323 | 24 | 1 | 0 | 0 | ✅ |
 | `ads-ip` | 0 | 0 | 0 | 0 | 22 | 0 | ✅ |
 | `ai` | 54 | 199 | 0 | 1 | 0 | 0 | ✅ |
 | `direct-domain` | 529 | 6558 | 0 | 9 | 0 | 0 | ✅ |
@@ -58,11 +58,11 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 8 / 1 |
-| 产物 | `dist/ads.srs` — 168586 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 22830 / 13736 / 13487 |
-| 删除: 上游重复 / 被覆盖 | 9094 / 249 |
-| 匹配器 | domain=137, domain_suffix=13303, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | = 无变化 |
+| 产物 | `dist/ads.srs` — 168652 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 22846 / 13756 / 13507 |
+| 删除: 上游重复 / 被覆盖 | 9090 / 249 |
+| 匹配器 | domain=137, domain_suffix=13323, domain_keyword=24, domain_regex=1, ip_cidr=22 |
+| 与上次提交对比 | +28 / -8 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -70,7 +70,7 @@
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
 | `geosite-category-ads-all.srs` | 8252 B | 917 |
-| `adblocksingboxlite.srs` | 49118 B | 6239 |
+| `adblocksingboxlite.srs` | 49179 B | 6255 |
 | `category-social-media-!cn@ads.srs` | 241 B | 21 |
 | `category-social-media-cn@ads.srs` | 270 B | 26 |
 | `BanAD.srs` | 72023 B | 8911 |
@@ -80,6 +80,34 @@
 | `local/ads.txt` (本地手写) | - | 1 |
 
 </details>
+
+与上次相比 **移除 8 条**（前 10 条，完整见明细文件）：
+
+```
+domain_suffix	3p.ampproject.net
+domain_suffix	adsimg.kompas.com.0d0007d9.cdnhwc8.cn
+domain_suffix	c.vrrzmvb.cn
+domain_suffix	events.op.hicloud.com
+domain_suffix	penaikaucmu.net
+domain_suffix	qpb1.sohu.com.cname209.yjs-cdn.com
+domain_suffix	sdkserver-dra.op.hicloud.com
+domain_suffix	ssp.1nmob.com
+```
+
+与上次相比 **新增 28 条**（前 10 条）：
+
+```
+domain_suffix	adgw.alipay.com
+domain_suffix	amdc-sibling.alipay.com.cn
+domain_suffix	amdc-tb.alipay.com.cn
+domain_suffix	amdc-thirdparty.alipay.com
+domain_suffix	amdc.alipay.com.cn
+domain_suffix	api-1.data.meitu.com
+domain_suffix	attr-asia.vivoglobal.com
+domain_suffix	clientlogusf.music.163.com
+domain_suffix	cm.bilibili.com
+domain_suffix	cradfgt.bond
+```
 
 ### ai
 
@@ -117,7 +145,7 @@
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 61276 B | 9728 |
+| `geosite-cn.srs` | 61275 B | 9728 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `115.srs` | 154 B | 14 |
