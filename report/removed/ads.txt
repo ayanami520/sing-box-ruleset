@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/ads.txt (不提交, 随 CI artifact 上传)
-# 本次共 8003 行 (dup=7754, covered=249); 提交版上限 2000 行
+# 本次共 8013 行 (dup=7760, covered=253); 提交版上限 2000 行
 dup	domain	adblogger.vk.com
 dup	domain	adblogger.vk.ru
 dup	domain	ads.vk.com
@@ -12,6 +12,7 @@ dup	domain	ads.vk.ru
 dup	domain	adv.vk.ru
 dup	domain	advk.vk.ru
 dup	domain	analytics.vk.ru
+dup	domain	o30969.ingest.us.sentry.io
 dup	domain	stats.vk-portal.net
 dup	domain	target.vk.com
 dup	domain_suffix	0001-metrics1-drcn-dt-dbankcloud-cn.geac.dbankedge.cn
@@ -1174,6 +1175,8 @@ dup	domain_suffix	ads-monitoring.shziyi.com
 dup	domain_suffix	ads-shopping.shouqianba.com
 dup	domain_suffix	ads-splash-i1.xhscdn.com
 dup	domain_suffix	ads-splash-i2.xhscdn.com
+dup	domain_suffix	ads-splash-v1.xhscdn.com
+dup	domain_suffix	ads-splash-v2.xhscdn.com
 dup	domain_suffix	ads-twitter.com
 dup	domain_suffix	ads-union.jd.com
 dup	domain_suffix	ads-v1.xhscdn.com
@@ -1203,6 +1206,7 @@ dup	domain_suffix	ads.huantest.com
 dup	domain_suffix	ads.huawei.com
 dup	domain_suffix	ads.icloseli.cn
 dup	domain_suffix	ads.inteyun.cn
+dup	domain_suffix	ads.ishansong.com
 dup	domain_suffix	ads.linkedin.cn
 dup	domain_suffix	ads.linkedin.com
 dup	domain_suffix	ads.manguoguo.com
@@ -1448,6 +1452,7 @@ dup	domain_suffix	alitui.weibo.com
 dup	domain_suffix	all.cnzz.com.danuoyi.tbcache.com
 dup	domain_suffix	allcars.cn
 dup	domain_suffix	alliance-adreq-asia.vivoglobal.com
+dup	domain_suffix	alltbcsp2p.baidu.com
 dup	domain_suffix	allyes.cn
 dup	domain_suffix	alnhfq9ov4.com
 dup	domain_suffix	als.baidu.com
@@ -1592,7 +1597,6 @@ dup	domain_suffix	api-analytics.zepp.com
 dup	domain_suffix	api-cn.cdo.heytapmobi.com
 dup	domain_suffix	api-data-collection.insta360.cn
 dup	domain_suffix	api-event.falconnet.app
-dup	domain_suffix	api-flow.flyme.cn
 dup	domain_suffix	api-flow.meizu.com
 dup	domain_suffix	api-fp-retry-bj.fengkongcloud.com
 dup	domain_suffix	api-fp-retry-na.fengkongcloud.com
@@ -2001,8 +2005,4 @@ dup	domain_suffix	bmjs.xzw.com
 dup	domain_suffix	bmzzojmzu.com
 dup	domain_suffix	bn067lnkrb.com
 dup	domain_suffix	bncqucpia.com
-dup	domain_suffix	bnobmgl.icu
-dup	domain_suffix	boardx.huanqiu.com
-dup	domain_suffix	bobo.com
-dup	domain_suffix	bokewin.cn
-# ... 已截断: 共 8003 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
+# ... 已截断: 共 8013 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
