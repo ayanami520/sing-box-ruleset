@@ -7,19 +7,19 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 1 | 168747 | 22886 | 9096 | 253 | 13537 | +41 / -11 |
-| `ads-domain` | 派生(ads) | 0 | 168654 | 13515 | 0 | 0 | 13515 | +41 / -11 |
+| `ads` | 8 | 1 | 168491 | 22782 | 8997 | 245 | 13540 | +23 / -20 |
+| `ads-domain` | 派生(ads) | 0 | 168368 | 13518 | 0 | 0 | 13518 | +23 / -20 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
-| `ai` | 1 | 0 | 2687 | 257 | 0 | 0 | 257 | +3 / -0 |
-| `direct-domain` | 13 | 0 | 41437 | 10415 | 518 | 2781 | 7116 | +20 / -0 |
+| `ai` | 1 | 0 | 2687 | 257 | 0 | 0 | 257 | = 无变化 |
+| `direct-domain` | 13 | 0 | 41456 | 10421 | 518 | 2784 | 7119 | +3 / -0 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
-| `google` | 1 | 0 | 7274 | 960 | 0 | 78 | 882 | +15 / -0 |
+| `google` | 1 | 0 | 7274 | 960 | 0 | 78 | 882 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
 | `steam-proxy` | 0 | 38 | 460 | 38 | 0 | 0 | 38 | = 无变化 |
 | `tailscale` | 1 | 0 | 80 | 3 | 0 | 0 | 3 | = 无变化 |
-| `twitter` | 1 | 0 | 341 | 25 | 0 | 0 | 25 | +1 / -0 |
+| `twitter` | 1 | 0 | 341 | 26 | 0 | 1 | 25 | = 无变化 |
 | `us` | 1 | 8 | 667 | 60 | 0 | 0 | 60 | = 无变化 |
-| `youtube` | 1 | 0 | 1374 | 194 | 0 | 1 | 193 | +20 / -5 |
+| `youtube` | 1 | 0 | 1374 | 194 | 0 | 1 | 193 | = 无变化 |
 
 - `原始条目` = 各上游条目直接相加（`local/` 手写条目也算在内，含重复）；`最终条目` 才是写进 `.srs` 的条数。
 - `覆盖删除` = 被更短的 `domain_suffix` 覆盖而剔除的条目（语义等价）。
@@ -29,11 +29,11 @@
 
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
-| `ads` | 137 | 13353 | 24 | 1 | 22 | 0 | ✅ |
-| `ads-domain` | 137 | 13353 | 24 | 1 | 0 | 0 | ✅ |
+| `ads` | 144 | 13349 | 24 | 1 | 22 | 0 | ✅ |
+| `ads-domain` | 144 | 13349 | 24 | 1 | 0 | 0 | ✅ |
 | `ads-ip` | 0 | 0 | 0 | 0 | 22 | 0 | ✅ |
 | `ai` | 55 | 201 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 530 | 6577 | 0 | 9 | 0 | 0 | ✅ |
+| `direct-domain` | 530 | 6580 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8168 | 0 | ✅ |
 | `google` | 31 | 849 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
@@ -58,20 +58,20 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 8 / 1 |
-| 产物 | `dist/ads.srs` — 168747 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 22886 / 13790 / 13537 |
-| 删除: 上游重复 / 被覆盖 | 9096 / 253 |
-| 匹配器 | domain=137, domain_suffix=13353, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | +41 / -11 |
+| 产物 | `dist/ads.srs` — 168491 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 22782 / 13785 / 13540 |
+| 删除: 上游重复 / 被覆盖 | 8997 / 245 |
+| 匹配器 | domain=144, domain_suffix=13349, domain_keyword=24, domain_regex=1, ip_cidr=22 |
+| 与上次提交对比 | +23 / -20 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-category-ads-all.srs` | 8248 B | 918 |
-| `adblocksingboxlite.srs` | 49505 B | 6293 |
-| `category-social-media-!cn@ads.srs` | 269 B | 22 |
+| `geosite-category-ads-all.srs` | 8144 B | 905 |
+| `adblocksingboxlite.srs` | 49024 B | 6201 |
+| `category-social-media-!cn@ads.srs` | 276 B | 23 |
 | `category-social-media-cn@ads.srs` | 270 B | 26 |
 | `BanAD.srs` | 72023 B | 8911 |
 | `BanADCompany.srs` | 1473 B | 131 |
@@ -81,34 +81,34 @@
 
 </details>
 
-与上次相比 **移除 11 条**（前 10 条，完整见明细文件）：
+与上次相比 **移除 20 条**（前 10 条，完整见明细文件）：
 
 ```
-domain_suffix	ads.bestads.com
-domain_suffix	ai-youdao.com.cn
-domain_suffix	bd.dhsz.cn
-domain_suffix	ceoerap.click
-domain_suffix	dhl-pl.xyz
-domain_suffix	feishu-app.com.cn
-domain_suffix	fentanylfacta.com
-domain_suffix	gamefortresi.com
-domain_suffix	interiaplzerostore.edgeone.dev
-domain_suffix	suldan-dpgdx8ln8j5x.edgeone.dev
+domain_suffix	appsflyersdk.com
+domain_suffix	awyyzx.com
+domain_suffix	cnlr.thepornstar.com
+domain_suffix	datayi.cn
+domain_suffix	getsentry.com
+domain_suffix	gio.ren
+domain_suffix	growin.cn
+domain_suffix	growingio.cn
+domain_suffix	medad.med.wanfangdata.com.cn
+domain_suffix	okmgy.cn
 ```
 
-与上次相比 **新增 41 条**（前 10 条）：
+与上次相比 **新增 23 条**（前 10 条）：
 
 ```
-domain_suffix	aa.qualcomm.cn
-domain_suffix	ad.xiaohongshu.com
-domain_suffix	ads-bid.leadmoad.com
-domain_suffix	adsbid.leadmoad.com
-domain_suffix	adx-strategy-api.linksprox.com
-domain_suffix	amdc-sibling-tb.alipay.com.cn
-domain_suffix	ams-howl.api.intl.miui.com
-domain_suffix	answers.teradata.cn
-domain_suffix	azsxcty.bond
-domain_suffix	bestads.com
+domain	disney.my.sentry.io
+domain	o207216.ingest.sentry.io
+domain	o207216.ingest.us.sentry.io
+domain	o30969.ingest.us.sentry.io
+domain	o33249.ingest.sentry.io
+domain	o33249.ingest.us.sentry.io
+domain	o4504926511693824.ingest.sentry.io
+domain_suffix	ab.hc23.com
+domain_suffix	ap-dw-collect.ksord.com
+domain_suffix	app.getsentry.com
 ```
 
 ### ai
@@ -120,7 +120,7 @@ domain_suffix	bestads.com
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 257 / 257 / 257 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=55, domain_suffix=201, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | +3 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
@@ -131,31 +131,23 @@ domain_suffix	bestads.com
 
 </details>
 
-与上次相比 **新增 3 条**（前 10 条）：
-
-```
-domain	stitch.googleapis.com
-domain_suffix	google.ai
-domain_suffix	stitch.google.com
-```
-
 ### direct-domain
 
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 13 / 0 |
-| 产物 | `dist/direct-domain.srs` — 41437 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10415 / 9897 / 7116 |
-| 删除: 上游重复 / 被覆盖 | 518 / 2781 |
-| 匹配器 | domain=530, domain_suffix=6577, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +20 / -0 |
+| 产物 | `dist/direct-domain.srs` — 41456 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10421 / 9903 / 7119 |
+| 删除: 上游重复 / 被覆盖 | 518 / 2784 |
+| 匹配器 | domain=530, domain_suffix=6580, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +3 / -0 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 61438 B | 9754 |
+| `geosite-cn.srs` | 61484 B | 9760 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `115.srs` | 154 B | 14 |
@@ -171,19 +163,12 @@ domain_suffix	stitch.google.com
 
 </details>
 
-与上次相比 **新增 20 条**（前 10 条）：
+与上次相比 **新增 3 条**（前 10 条）：
 
 ```
-domain	device-config.pcms.apple.com
-domain_suffix	allsaints.group
-domain_suffix	allsaints.site
-domain_suffix	allsaints.tv
-domain_suffix	allsaintsm.com
-domain_suffix	allsaintsmusic.com
-domain_suffix	asofme.com
-domain_suffix	asofone.com
-domain_suffix	asofone.xyz
-domain_suffix	cddyjy.com
+domain_suffix	baiduyijian.com
+domain_suffix	bcehost.com
+domain_suffix	cysuo.com
 ```
 
 ### direct-ip
@@ -215,7 +200,7 @@ domain_suffix	cddyjy.com
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 960 / 960 / 882 |
 | 删除: 上游重复 / 被覆盖 | 0 / 78 |
 | 匹配器 | domain=31, domain_suffix=849, domain_keyword=0, domain_regex=2, ip_cidr=0 |
-| 与上次提交对比 | +15 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/google.txt`](removed/google.txt) |
 
 <details><summary>上游明细</summary>
@@ -225,21 +210,6 @@ domain_suffix	cddyjy.com
 | `geosite-google.srs` | 7980 B | 960 |
 
 </details>
-
-与上次相比 **新增 15 条**（前 10 条）：
-
-```
-domain_suffix	google.ai
-domain_suffix	youtube.co.it
-domain_suffix	youtube.co.me
-domain_suffix	youtube.co.ni
-domain_suffix	youtube.co.nl
-domain_suffix	youtube.co.rs
-domain_suffix	youtube.com.cy
-domain_suffix	youtube.com.kh
-domain_suffix	youtube.ec
-domain_suffix	youtube.hn
-```
 
 ### steam-cn
 
@@ -308,25 +278,19 @@ domain_suffix	youtube.hn
 |---|---|
 | 上游数 / 本地条目 | 1 / 0 |
 | 产物 | `dist/twitter.srs` — 341 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 25 / 25 / 25 |
-| 删除: 上游重复 / 被覆盖 | 0 / 0 |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 26 / 26 / 25 |
+| 删除: 上游重复 / 被覆盖 | 0 / 1 |
 | 匹配器 | domain=1, domain_suffix=24, domain_keyword=0, domain_regex=0, ip_cidr=0 |
-| 与上次提交对比 | +1 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/twitter.txt`](removed/twitter.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-twitter.srs` | 338 B | 25 |
+| `geosite-twitter.srs` | 341 B | 26 |
 
 </details>
-
-与上次相比 **新增 1 条**（前 10 条）：
-
-```
-domain	o30969.ingest.us.sentry.io
-```
 
 ### us
 
@@ -358,7 +322,7 @@ domain	o30969.ingest.us.sentry.io
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 194 / 194 / 193 |
 | 删除: 上游重复 / 被覆盖 | 0 / 1 |
 | 匹配器 | domain=7, domain_suffix=186, domain_keyword=0, domain_regex=0, ip_cidr=0 |
-| 与上次提交对比 | +20 / -5 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/youtube.txt`](removed/youtube.txt) |
 
 <details><summary>上游明细</summary>
@@ -368,28 +332,3 @@ domain	o30969.ingest.us.sentry.io
 | `geosite-youtube.srs` | 1367 B | 194 |
 
 </details>
-
-与上次相比 **移除 5 条**（前 10 条，完整见明细文件）：
-
-```
-domain_suffix	wide-youtube.l.google.com
-domain_suffix	youtube-ui.l.google.com
-domain_suffix	youtube.googleapis.com
-domain_suffix	youtubeembeddedplayer.googleapis.com
-domain_suffix	youtubei.googleapis.com
-```
-
-与上次相比 **新增 20 条**（前 10 条）：
-
-```
-domain	jnn-pa.googleapis.com
-domain	wide-youtube.l.google.com
-domain	youtube-ui.l.google.com
-domain	youtube.googleapis.com
-domain	youtubeembeddedplayer.googleapis.com
-domain	youtubei.googleapis.com
-domain_suffix	youtube.co.it
-domain_suffix	youtube.co.me
-domain_suffix	youtube.co.ni
-domain_suffix	youtube.co.nl
-```
