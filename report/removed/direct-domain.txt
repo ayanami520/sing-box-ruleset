@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3274 行 (dup=490, covered=2784); 提交版上限 2000 行
+# 本次共 3276 行 (dup=490, covered=2786); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -1107,6 +1107,7 @@ covered	domain_suffix	caocao.com.cn	cn
 covered	domain_suffix	caocaokeji.cn	cn
 covered	domain_suffix	capcut.cn	cn
 covered	domain_suffix	cas.cn	cn
+covered	domain_suffix	cass.cn	cn
 covered	domain_suffix	cb.baidu.com	baidu.com
 covered	domain_suffix	cbern.com.cn	cn
 covered	domain_suffix	cbjs.baidu.com	baidu.com
@@ -2004,5 +2005,4 @@ covered	domain_suffix	ja2.gamersky.com	gamersky.com
 covered	domain_suffix	jac.com.cn	cn
 covered	domain_suffix	japps.cn	cn
 covered	domain_suffix	jd-ex.cn	cn
-covered	domain_suffix	jd-ex.com.cn	cn
-# ... 已截断: 共 3274 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+# ... 已截断: 共 3276 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
