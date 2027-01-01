@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/ads.txt (不提交, 随 CI artifact 上传)
-# 本次共 6065 行 (dup=5800, covered=265); 提交版上限 2000 行
+# 本次共 6252 行 (dup=6026, covered=226); 提交版上限 2000 行
 dup	domain	adblogger.vk.com
 dup	domain	adblogger.vk.ru
 dup	domain	ads-api.twitter.com
@@ -113,6 +113,7 @@ dup	domain_suffix	1.yuexw.com
 dup	domain_suffix	1.yxzw.com.cn
 dup	domain_suffix	1.zhev.com.cn
 dup	domain_suffix	1.zuowenjun.com
+dup	domain_suffix	10000xing.cn
 dup	domain_suffix	104i5bbzs.com
 dup	domain_suffix	10eni3ogoo.com
 dup	domain_suffix	11.96131.com.cn
@@ -215,6 +216,7 @@ dup	domain_suffix	22eo9qlbpt.com
 dup	domain_suffix	22qcvn8hq.com
 dup	domain_suffix	22svkcdbyp.com
 dup	domain_suffix	22vie9ula.com
+dup	domain_suffix	2345.com
 dup	domain_suffix	23cox7hu4.com
 dup	domain_suffix	23dx6xe42.com
 dup	domain_suffix	24jp8wjmho.com
@@ -301,6 +303,7 @@ dup	domain_suffix	35lnvz97cg.com
 dup	domain_suffix	35wo96wkjs.com
 dup	domain_suffix	360ads.com
 dup	domain_suffix	360in.com
+dup	domain_suffix	360kuai.com
 dup	domain_suffix	360os.com
 dup	domain_suffix	365dmp.com
 dup	domain_suffix	36frocopxp.com
@@ -351,6 +354,7 @@ dup	domain_suffix	3x1ry6we9.com
 dup	domain_suffix	3xeedcdci.com
 dup	domain_suffix	3xeo00tqz.com
 dup	domain_suffix	3ylj411rdn.com
+dup	domain_suffix	40017.cn
 dup	domain_suffix	40nao7anx6.com
 dup	domain_suffix	40vhwswtr6.com
 dup	domain_suffix	412dyo1ef.com
@@ -423,6 +427,7 @@ dup	domain_suffix	51yes.com
 dup	domain_suffix	51ympuu7y.com
 dup	domain_suffix	52aoteman.com
 dup	domain_suffix	52pk.com
+dup	domain_suffix	53kf.com
 dup	domain_suffix	54igqsjd9.com
 dup	domain_suffix	54kefu.net
 dup	domain_suffix	555sq.com.cn
@@ -436,6 +441,7 @@ dup	domain_suffix	56pxywt379.com
 dup	domain_suffix	56wj96l0x.com
 dup	domain_suffix	57573zubo36833.com
 dup	domain_suffix	57l2ng6r91.com
+dup	domain_suffix	58tg.com
 dup	domain_suffix	595image.com
 dup	domain_suffix	59ufs4hof5.com
 dup	domain_suffix	59zzkdt8pj.com
@@ -606,6 +612,7 @@ dup	domain_suffix	7klc3u75r.com
 dup	domain_suffix	7kqn7qz4g4.com
 dup	domain_suffix	7lavkpncj.com
 dup	domain_suffix	7magjd84rd.com
+dup	domain_suffix	7moor.com
 dup	domain_suffix	7mus3aqqv.com
 dup	domain_suffix	7mx63ygcti.com
 dup	domain_suffix	7mxn77h4vr.com
@@ -623,7 +630,6 @@ dup	domain_suffix	7u7jwonbf.com
 dup	domain_suffix	7ue931y0gn.com
 dup	domain_suffix	7usgqu07mk.com
 dup	domain_suffix	7w7kditsz.com
-dup	domain_suffix	7xi9g1.com1.z0.glb.clouddn.com
 dup	domain_suffix	7xkdyg9b8k.com
 dup	domain_suffix	7xm6spgwu.com
 dup	domain_suffix	7xx3jbcil.com
@@ -798,7 +804,6 @@ dup	domain_suffix	a2.xinhuanet.com
 dup	domain_suffix	a2pfs5k90i.com
 dup	domain_suffix	a2put.chinaz.com
 dup	domain_suffix	a3.jandan.net
-dup	domain_suffix	a32a.com.cn
 dup	domain_suffix	a3p4.net
 dup	domain_suffix	a4bbltm3u2.com
 dup	domain_suffix	a4j126meg3.com
@@ -836,6 +841,7 @@ dup	domain_suffix	abody.39.net
 dup	domain_suffix	abroad-ad.kingsoft-office-service.com
 dup	domain_suffix	abtest-ch.snssdk.com
 dup	domain_suffix	abtest.alibaba.com
+dup	domain_suffix	ac.dun.163yun.com
 dup	domain_suffix	ac00qmnjz.com
 dup	domain_suffix	ac1.pingpingw.com
 dup	domain_suffix	acc.3gbizhi.com
@@ -871,6 +877,7 @@ dup	domain_suffix	ad-sdk-config.youdao.com
 dup	domain_suffix	ad-sdk.altamob.xiaoying.co
 dup	domain_suffix	ad-sdk.huxiu.com
 dup	domain_suffix	ad.12306.cn
+dup	domain_suffix	ad.163.com
 dup	domain_suffix	ad.3.cn
 dup	domain_suffix	ad.51wnl.com
 dup	domain_suffix	ad.a.yximgs.com
@@ -915,6 +922,7 @@ dup	domain_suffix	ad.shunchangzhixing.com
 dup	domain_suffix	ad.sina.com.cn
 dup	domain_suffix	ad.snappea.com
 dup	domain_suffix	ad.tencentmusic.com
+dup	domain_suffix	ad.thsi.cn
 dup	domain_suffix	ad.toutiao.com
 dup	domain_suffix	ad.us.sinaimg.cn
 dup	domain_suffix	ad.v3mh.com
@@ -1029,10 +1037,15 @@ dup	domain_suffix	ads-sg.tiktok.com
 dup	domain_suffix	ads-shopping.shouqianba.com
 dup	domain_suffix	ads-twitter.com
 dup	domain_suffix	ads-union.jd.com
+dup	domain_suffix	ads-video-al.xhscdn.com
+dup	domain_suffix	ads-video-qc.xhscdn.com
 dup	domain_suffix	ads-vp5.xhscdn.com
+dup	domain_suffix	ads.95516.com
+dup	domain_suffix	ads.adagent.chacha.com
 dup	domain_suffix	ads.china.com
 dup	domain_suffix	ads.csdn.net
 dup	domain_suffix	ads.cup.com.cn
+dup	domain_suffix	ads.doit.com.cn
 dup	domain_suffix	ads.google.cn
 dup	domain_suffix	ads.house365.com
 dup	domain_suffix	ads.huan.tv
@@ -1041,6 +1054,7 @@ dup	domain_suffix	ads.icloseli.cn
 dup	domain_suffix	ads.ishansong.com
 dup	domain_suffix	ads.linkedin.com
 dup	domain_suffix	ads.music.126.net
+dup	domain_suffix	ads.people.com.cn
 dup	domain_suffix	ads.service.kugou.com
 dup	domain_suffix	ads.sina.com
 dup	domain_suffix	ads.sohu.com
@@ -1048,6 +1062,7 @@ dup	domain_suffix	ads.tiktok.com
 dup	domain_suffix	ads.uc.cn
 dup	domain_suffix	ads.union.jd.com
 dup	domain_suffix	ads.unitychina.cn
+dup	domain_suffix	ads.v3mh.com
 dup	domain_suffix	ads.yahoo.com
 dup	domain_suffix	ads.youtube.com
 dup	domain_suffix	ads.zhinengxiyifang.cn
@@ -1056,6 +1071,8 @@ dup	domain_suffix	ads3-normal-lf.zijieapi.com
 dup	domain_suffix	ads3-normal-lq.zijieapi.com
 dup	domain_suffix	ads3-normal.zijieapi.com
 dup	domain_suffix	ads360.cn
+dup	domain_suffix	ads5-normal-hl.zijieapi.com
+dup	domain_suffix	ads5-normal-lf.zijieapi.com
 dup	domain_suffix	ads5-normal-lq.zijieapi.com
 dup	domain_suffix	ads5-normal.zijieapi.com
 dup	domain_suffix	adsage.cn
@@ -1120,24 +1137,34 @@ dup	domain_suffix	adtrack.xiaojukeji.com
 dup	domain_suffix	adtx2.cn
 dup	domain_suffix	adups.cn
 dup	domain_suffix	adups.com
+dup	domain_suffix	adutp.com
+dup	domain_suffix	aduu.cn
 dup	domain_suffix	adv-sv-show.focus.cn
 dup	domain_suffix	adv-sv-stat.focus.cn
 dup	domain_suffix	adv.ccb.com
 dup	domain_suffix	adv.sec.intl.miui.com
 dup	domain_suffix	adv.sec.miui.com
 dup	domain_suffix	adv.vk.com
+dup	domain_suffix	adver.pengyou.com
 dup	domain_suffix	advert.api.thejoyrun.com
+dup	domain_suffix	advertise.ldplayer.net
 dup	domain_suffix	advertpay-vip-ssl.xunlei.com
 dup	domain_suffix	adview.cn
 dup	domain_suffix	adview.com
+dup	domain_suffix	advlion.com
+dup	domain_suffix	advmob.cn
 dup	domain_suffix	adwetec.com
 dup	domain_suffix	adwo.com
 dup	domain_suffix	adx-api.jinmo.tech
+dup	domain_suffix	adx-drcn.op.dbankcloud.cn
+dup	domain_suffix	adx-dre.op.hicloud.com
+dup	domain_suffix	adx-f.ads.heytapmobi.com
 dup	domain_suffix	adx-id.ads.heytapmobi.com
 dup	domain_suffix	adx-in.ads.heytapmobi.com
 dup	domain_suffix	adx-open-service.youku.com
 dup	domain_suffix	adx-sg.ads.heytapmobi.com
 dup	domain_suffix	adx.36kr.com
+dup	domain_suffix	adx.ads.heytapmobi.com
 dup	domain_suffix	adx.mala.cn
 dup	domain_suffix	adx.sogaha.cn
 dup	domain_suffix	adx.xiaodutv.com
@@ -1150,6 +1177,7 @@ dup	domain_suffix	adyun.com
 dup	domain_suffix	adzp.cn
 dup	domain_suffix	ae.bdstatic.com
 dup	domain_suffix	aegis.qq.com
+dup	domain_suffix	aem.dentsuchina.cn
 dup	domain_suffix	aeonoizq67.com
 dup	domain_suffix	aexoao7lg6.com
 dup	domain_suffix	af1tsjdta.com
@@ -1158,6 +1186,8 @@ dup	domain_suffix	afdconf.baidu.com
 dup	domain_suffix	affiliate.klook.com
 dup	domain_suffix	afp.alicdn.com
 dup	domain_suffix	afp.iqiyi.com
+dup	domain_suffix	africa.edm.globalsources.com
+dup	domain_suffix	ahm.jiankang123.net
 dup	domain_suffix	ahtjhe1bka.com
 dup	domain_suffix	ai.bioon.com
 dup	domain_suffix	ai.m.taobao.com
@@ -1165,6 +1195,7 @@ dup	domain_suffix	aickw1c4w.com
 dup	domain_suffix	aicleaner.shouji.360.cn
 dup	domain_suffix	aidfni7yk0.com
 dup	domain_suffix	aihaoduo.cn
+dup	domain_suffix	ainb01010zh.com
 dup	domain_suffix	ainb12251zh.com
 dup	domain_suffix	aiseet.aa.atianqi.com
 dup	domain_suffix	aisnj.cn
@@ -1183,6 +1214,9 @@ dup	domain_suffix	al.autohome.com.cn
 dup	domain_suffix	al.newxue.com
 dup	domain_suffix	al1n6v56m.com
 dup	domain_suffix	alert.autohome.com.cn
+dup	domain_suffix	ali-ad.a.yximgs.com
+dup	domain_suffix	ali-p2p-v2.pull.yximgs.com
+dup	domain_suffix	ali-p2p.pull.yximgs.com
 dup	domain_suffix	alimama.alicdn.com
 dup	domain_suffix	alipaylog.com
 dup	domain_suffix	alitui.weibo.com
@@ -1213,7 +1247,11 @@ dup	domain_suffix	analytics.126.com
 dup	domain_suffix	analytics.163.com
 dup	domain_suffix	analytics.300624.com
 dup	domain_suffix	analytics.afirstsoft.cn
+dup	domain_suffix	analytics.apps.seabroadnet.com
+dup	domain_suffix	analytics.cherry-ai.com
 dup	domain_suffix	analytics.cnblogs.com
+dup	domain_suffix	analytics.dealmoon.com
+dup	domain_suffix	analytics.dsyqt.com
 dup	domain_suffix	analytics.facebook.com
 dup	domain_suffix	analytics.ganji.com
 dup	domain_suffix	analytics.ifanrusercontent.com
@@ -1275,7 +1313,6 @@ dup	domain_suffix	api.antibanads.com
 dup	domain_suffix	api.apm.cn
 dup	domain_suffix	api.brs.intl.miui.com
 dup	domain_suffix	api.collect.data.intl.miui.com
-dup	domain_suffix	api.d.xiaomi.com
 dup	domain_suffix	api.firwinds.site
 dup	domain_suffix	api.hdtv.letv.com
 dup	domain_suffix	api.hzsanjiaomao.com
@@ -1300,6 +1337,7 @@ dup	domain_suffix	api.sve.cc
 dup	domain_suffix	api.taboola.sve.cc
 dup	domain_suffix	api.tusdk.com
 dup	domain_suffix	api.youngle.site
+dup	domain_suffix	api5-normal-quic-lf.ixigua.com
 dup	domain_suffix	apidns.kwd.inkuai.com
 dup	domain_suffix	apilog-web.acfun.cn
 dup	domain_suffix	apisgame.iqiyi.com
@@ -1323,12 +1361,14 @@ dup	domain_suffix	app-analytics-ru.huami.com
 dup	domain_suffix	app-analytics-services-att.com
 dup	domain_suffix	app-analytics-services.com
 dup	domain_suffix	app-log-lab.immomo.com
+dup	domain_suffix	app-log-oversea.immomo.com
 dup	domain_suffix	app-measurement.com
 dup	domain_suffix	app-monitor.ele.me
 dup	domain_suffix	app.aflink.com
 dup	domain_suffix	app.aplus.pptv.com
 dup	domain_suffix	app.log.nf.migu.cn
 dup	domain_suffix	app.moji001.com
+dup	domain_suffix	app.partnerboost.com
 dup	domain_suffix	app.storage.yunvm.com
 dup	domain_suffix	app.update.lenovo.com
 dup	domain_suffix	appc.baidu.com
@@ -1387,6 +1427,7 @@ dup	domain_suffix	atanx2.alicdn.com
 dup	domain_suffix	atb-stats-api.imolive.tv
 dup	domain_suffix	atiws.aipai.com
 dup	domain_suffix	ato.tooopen.com
+dup	domain_suffix	atpanel.com
 dup	domain_suffix	attribuly.com
 dup	domain_suffix	audid-api-sg.taobao.com
 dup	domain_suffix	audid-api.taobao.com
@@ -1440,6 +1481,7 @@ dup	domain_suffix	baiducom.bj.bcebos.com
 dup	domain_suffix	baidustatic.com
 dup	domain_suffix	baifen.music.baidu.com
 dup	domain_suffix	baifendian.com
+dup	domain_suffix	baixing.com
 dup	domain_suffix	banana.le.com
 dup	domain_suffix	banmamedia.com
 dup	domain_suffix	bar.baidu.com
@@ -1551,7 +1593,9 @@ dup	domain_suffix	bn067lnkrb.com
 dup	domain_suffix	bncqucpia.com
 dup	domain_suffix	bnobmgl.icu
 dup	domain_suffix	boardx.huanqiu.com
+dup	domain_suffix	bobo.com
 dup	domain_suffix	boost-cmp.hismarttv.com
+dup	domain_suffix	bootcss.com
 dup	domain_suffix	borh1pxlp.com
 dup	domain_suffix	bowo666.com
 dup	domain_suffix	bp44bqnvdb.com
@@ -1568,7 +1612,6 @@ dup	domain_suffix	brc.englishtimes.cc
 dup	domain_suffix	brc.languageclass.cc
 dup	domain_suffix	brc2.aigrammar.net
 dup	domain_suffix	bro.flyme.cn
-dup	domain_suffix	browser.events.data.msn.cn
 dup	domain_suffix	browsercfg-drcn.cloud.dbankcloud.cn
 dup	domain_suffix	browserkernel.baidu.com
 dup	domain_suffix	browsertdidticket.m.qq.com
@@ -1705,6 +1748,7 @@ dup	domain_suffix	cgicol.amap.com
 dup	domain_suffix	cgigc.com.cn
 dup	domain_suffix	chance-ad.com
 dup	domain_suffix	chanet.com.cn
+dup	domain_suffix	changyan.sohu.com
 dup	domain_suffix	channel-analysis-js.gmw.cn
 dup	domain_suffix	chaoku.oss-cn-chengdu.aliyuncs.com
 dup	domain_suffix	chat.quickcep.com
@@ -1775,6 +1819,7 @@ dup	domain_suffix	cmn4xjgp67.com
 dup	domain_suffix	cmpxaup.cn
 dup	domain_suffix	cms.grandcloud.cn
 dup	domain_suffix	cms.ucweb.com
+dup	domain_suffix	cmsjs.eastmoney.com
 dup	domain_suffix	cmx.autohome.com.cn
 dup	domain_suffix	cnsy8lwlyv.com
 dup	domain_suffix	cnxad.com
@@ -1820,7 +1865,6 @@ dup	domain_suffix	countpvn.light.fang.com
 dup	domain_suffix	countubn.light.soufun.com
 dup	domain_suffix	coywadlw9r.com
 dup	domain_suffix	cp.7y7.com
-dup	domain_suffix	cp.oupeng.com
 dup	domain_suffix	cp.qbaobei.com
 dup	domain_suffix	cp2.eastmoney.com
 dup	domain_suffix	cp7iys8fp.com
@@ -1894,12 +1938,14 @@ dup	domain_suffix	d2c1htpgj.com
 dup	domain_suffix	d2pfd8w05h.com
 dup	domain_suffix	d3.sina.com.cn
 dup	domain_suffix	d3q5v0ai8.com
+dup	domain_suffix	d4.sina.com.cn
 dup	domain_suffix	d48paxyhx.com
 dup	domain_suffix	d4cxdtup9.com
 dup	domain_suffix	d4dlgw9mi.com
 dup	domain_suffix	d4ehbdtlw.com
 dup	domain_suffix	d4rxxm6ig.com
 dup	domain_suffix	d4xmm7es84.com
+dup	domain_suffix	d5.sina.com.cn
 dup	domain_suffix	d5092moci.com
 dup	domain_suffix	d5zkrmttu.com
 dup	domain_suffix	d6gsujd8v.com
@@ -1917,6 +1963,7 @@ dup	domain_suffix	d9zx24n0d.com
 dup	domain_suffix	da.hunantv.com
 dup	domain_suffix	da.mgtv.com
 dup	domain_suffix	da.netease.com
+dup	domain_suffix	dabaoku.com
 dup	domain_suffix	daciuehpyf.com
 dup	domain_suffix	dads.wedobest.com.cn
 dup	domain_suffix	dadzz.cn
@@ -1947,62 +1994,15 @@ dup	domain_suffix	data.hicloud.com
 dup	domain_suffix	data.info.smart.com
 dup	domain_suffix	data.marketing.smart.com
 dup	domain_suffix	data.mistat.india.xiaomi.com
-dup	domain_suffix	data.mistat.intl.xiaomi.com
 dup	domain_suffix	data.mistat.rus.xiaomi.com
 dup	domain_suffix	data.mistat.xiaomi.com
 dup	domain_suffix	data.sec.intl.miui.com
 dup	domain_suffix	data.sec.miui.com
+dup	domain_suffix	data.smartinfo.future.smart.com
 dup	domain_suffix	data.smartmkt.future.smart.com
 dup	domain_suffix	data.ssports.com
 dup	domain_suffix	data.stage-notifications.future.smart.com
 dup	domain_suffix	data.waptime.cn
 dup	domain_suffix	datacollector-dra.dt.dbankcloud.cn
 dup	domain_suffix	dataflow.biliapi.com
-dup	domain_suffix	datamaster.com.cn
-dup	domain_suffix	datarangers-event.myrightone.com
-dup	domain_suffix	datas.tianqistatic.com
-dup	domain_suffix	dazhantai.com
-dup	domain_suffix	dbzolzzy7s.com
-dup	domain_suffix	dc.letv.com
-dup	domain_suffix	dc5koxhfh.com
-dup	domain_suffix	dcads.sina.com.cn
-dup	domain_suffix	dcbpm.suning.cn
-dup	domain_suffix	dcfxk68sp2.com
-dup	domain_suffix	dcqe7gez5.com
-dup	domain_suffix	dcwxhamq0.com
-dup	domain_suffix	dd81bp3qbj.com
-dup	domain_suffix	ddapp.cn
-dup	domain_suffix	ddckenbga.com
-dup	domain_suffix	ddhwxwi6h.com
-dup	domain_suffix	ddpoupmu.icu
-dup	domain_suffix	de.as.pptv.com
-dup	domain_suffix	de.pandora.xiaomi.com
-dup	domain_suffix	deeplink.locokids.cn
-dup	domain_suffix	deliver.kuwo.cn
-dup	domain_suffix	delivery.wasu.cn
-dup	domain_suffix	denpne.modelones.com
-dup	domain_suffix	detaillog-global-dual.coolbcloud.com
-dup	domain_suffix	detaillog-global-dual.coolccloud.com
-dup	domain_suffix	detaillog-global-dual.coolgcloud.com
-dup	domain_suffix	detaillog-global-dual.coolhcloud.com
-dup	domain_suffix	detailroi.com
-dup	domain_suffix	devll8j4n.com
-dup	domain_suffix	devlog-upload-os.hoyoverse.com
-dup	domain_suffix	dexinyi.cn
-dup	domain_suffix	df.huya.com
-dup	domain_suffix	df.tanx.com
-dup	domain_suffix	df33iyey8.com
-dup	domain_suffix	df6m7fvrds.com
-dup	domain_suffix	dgnqrl.icu
-dup	domain_suffix	dgrpeldt54.com
-dup	domain_suffix	dh5t3pyb6r.com
-dup	domain_suffix	dh8ypn3lq8.com
-dup	domain_suffix	dhcjty.com
-dup	domain_suffix	dhckj73qr3.com
-dup	domain_suffix	dhgyq2twp.com
-dup	domain_suffix	dianru.com
-dup	domain_suffix	diouidlf98.com
-dup	domain_suffix	disp.titan.mgtv.com
-dup	domain_suffix	dispatcher.camera360.com
-dup	domain_suffix	dispatcher.upmc.uc.cn
-# ... 已截断: 共 6065 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)
+# ... 已截断: 共 6252 行, 仅保留前 2000 行 (完整清单见 report/.full/ads.txt)

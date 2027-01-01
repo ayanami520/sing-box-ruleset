@@ -4,7 +4,7 @@
 #   dup     = 上游/本地之间重复; 同一值重复多次只列 1 行, 总重复条数见报告"重复删除"列
 #   covered = 被更短的 domain_suffix 覆盖; 语义等价, 删掉只省内存, 命中结果不变
 # 完整未截断清单: report/.full/direct-domain.txt (不提交, 随 CI artifact 上传)
-# 本次共 3276 行 (dup=490, covered=2786); 提交版上限 2000 行
+# 本次共 3319 行 (dup=491, covered=2828); 提交版上限 2000 行
 dup	domain	a1.mzstatic.com
 dup	domain	a2.mzstatic.com
 dup	domain	a3.mzstatic.com
@@ -330,6 +330,7 @@ dup	domain_suffix	hammi.cn
 dup	domain_suffix	hdslb.com
 dup	domain_suffix	hdslb.org
 dup	domain_suffix	hoopchina.com.cn
+dup	domain_suffix	hstong.com
 dup	domain_suffix	huasheng.cn
 dup	domain_suffix	hupu.com
 dup	domain_suffix	hupucdn.com
@@ -633,6 +634,7 @@ covered	domain_suffix	360sou.cn	cn
 covered	domain_suffix	360sou.com.cn	cn
 covered	domain_suffix	37.com.cn	cn
 covered	domain_suffix	3ili6.cn	cn
+covered	domain_suffix	3imx.cn	cn
 covered	domain_suffix	3type.cn	cn
 covered	domain_suffix	40017.cn	cn
 covered	domain_suffix	4008-517-517.cn	cn
@@ -686,6 +688,7 @@ covered	domain_suffix	aadrm.cn	cn
 covered	domain_suffix	aaej.cn	cn
 covered	domain_suffix	aaic.com.cn	cn
 covered	domain_suffix	aaid.umeng.com	umeng.com
+covered	domain_suffix	abchina.com.cn	cn
 covered	domain_suffix	aboutamazon.cn	cn
 covered	domain_suffix	acadn.cn	cn
 covered	domain_suffix	accuratead.cn	cn
@@ -926,6 +929,7 @@ covered	domain_suffix	aurorapush.cn	cn
 covered	domain_suffix	autohome.com.cn	cn
 covered	domain_suffix	autoimg.cn	cn
 covered	domain_suffix	autoimg.com.cn	cn
+covered	domain_suffix	autoreview.com.cn	cn
 covered	domain_suffix	auxauto.com.cn	cn
 covered	domain_suffix	auxshop.cn	cn
 covered	domain_suffix	auxsmart.com.cn	cn
@@ -1020,6 +1024,7 @@ covered	domain_suffix	beingfine.com.cn	cn
 covered	domain_suffix	beisen.cn	cn
 covered	domain_suffix	bestbuy.cn	cn
 covered	domain_suffix	bestbuy.com.cn	cn
+covered	domain_suffix	bestcem.cn	cn
 covered	domain_suffix	bestincapi.cn	cn
 covered	domain_suffix	bestincapp.cn	cn
 covered	domain_suffix	bestpay.cn	cn
@@ -1073,6 +1078,7 @@ covered	domain_suffix	bsclink.cn	cn
 covered	domain_suffix	bse.cn	cn
 covered	domain_suffix	bsurl.cn	cn
 covered	domain_suffix	bt.byr.cn	cn
+covered	domain_suffix	btg.com.cn	cn
 covered	domain_suffix	btrace.qq.com	qq.com
 covered	domain_suffix	bubei.com.cn	cn
 covered	domain_suffix	buf35.cn	cn
@@ -1081,6 +1087,7 @@ covered	domain_suffix	burningvocabulary.cn	cn
 covered	domain_suffix	butterfly-static.cn	cn
 covered	domain_suffix	butterflyai.cn	cn
 covered	domain_suffix	bxexpress.com.cn	cn
+covered	domain_suffix	bydauto.com.cn	cn
 covered	domain_suffix	byte-test.cn	cn
 covered	domain_suffix	bytecdn.cn	cn
 covered	domain_suffix	bytedance.cn	cn
@@ -1095,9 +1102,11 @@ covered	domain_suffix	byteurl.cn	cn
 covered	domain_suffix	bytexns.cn	cn
 covered	domain_suffix	bzclk.baidu.com	baidu.com
 covered	domain_suffix	c-adash.m.taobao.com	taobao.com
+covered	domain_suffix	c-ncap.org.cn	cn
 covered	domain_suffix	c-nfa.jd.com	jd.com
 covered	domain_suffix	c.sayhi.360.cn	cn
 covered	domain_suffix	c.uaa.iqiyi.com	iqiyi.com
+covered	domain_suffix	caam.org.cn	cn
 covered	domain_suffix	cae.cn	cn
 covered	domain_suffix	caijing.com.cn	cn
 covered	domain_suffix	cainiao.com.cn	cn
@@ -1108,10 +1117,15 @@ covered	domain_suffix	caocaokeji.cn	cn
 covered	domain_suffix	capcut.cn	cn
 covered	domain_suffix	cas.cn	cn
 covered	domain_suffix	cass.cn	cn
+covered	domain_suffix	catarc.ac.cn	cn
+covered	domain_suffix	catarc.org.cn	cn
 covered	domain_suffix	cb.baidu.com	baidu.com
+covered	domain_suffix	cb.com.cn	cn
 covered	domain_suffix	cbern.com.cn	cn
+covered	domain_suffix	cbjai.com.cn	cn
 covered	domain_suffix	cbjs.baidu.com	baidu.com
 covered	domain_suffix	cbn.cn	cn
+covered	domain_suffix	cbnet.com.cn	cn
 covered	domain_suffix	cc-pay.cn	cn
 covered	domain_suffix	ccb-life.com.cn	cn
 covered	domain_suffix	ccb.cn	cn
@@ -1272,6 +1286,7 @@ covered	domain_suffix	cisco.cn	cn
 covered	domain_suffix	cisco.com.cn	cn
 covered	domain_suffix	citibank.com.cn	cn
 covered	domain_suffix	citic-prudential.com.cn	cn
+covered	domain_suffix	citicaibank.cn	cn
 covered	domain_suffix	citicprufunds.com.cn	cn
 covered	domain_suffix	citv.net.cn	cn
 covered	domain_suffix	clawsentry.cn	cn
@@ -1309,6 +1324,7 @@ covered	domain_suffix	cncnimg.cn	cn
 covered	domain_suffix	cneo.com.cn	cn
 covered	domain_suffix	cnfood.cn	cn
 covered	domain_suffix	cnht.com.cn	cn
+covered	domain_suffix	cnii.com.cn	cn
 covered	domain_suffix	cnindex.com.cn	cn
 covered	domain_suffix	cninfo.com.cn	cn
 covered	domain_suffix	cnki.com.cn	cn
@@ -1336,6 +1352,7 @@ covered	domain_suffix	cozeide.cn	cn
 covered	domain_suffix	cozetest.cn	cn
 covered	domain_suffix	cozetest2.cn	cn
 covered	domain_suffix	cozetest3.cn	cn
+covered	domain_suffix	cpcn.com.cn	cn
 covered	domain_suffix	cpic.com.cn	cn
 covered	domain_suffix	cpro.baidu.com	baidu.com
 covered	domain_suffix	cpro.baidustatic.com	baidustatic.com
@@ -1354,6 +1371,8 @@ covered	domain_suffix	crash.163.com	163.com
 covered	domain_suffix	crash2.zhihu.com	zhihu.com
 covered	domain_suffix	crashlytics.163.com	163.com
 covered	domain_suffix	cravatar.cn	cn
+covered	domain_suffix	crbank.com.cn	cn
+covered	domain_suffix	crc.com.cn	cn
 covered	domain_suffix	cri.cn	cn
 covered	domain_suffix	cs.com.cn	cn
 covered	domain_suffix	csair.cn	cn
@@ -1472,6 +1491,7 @@ covered	domain_suffix	dianwoda.cn	cn
 covered	domain_suffix	dicos.com.cn	cn
 covered	domain_suffix	dict.cn	cn
 covered	domain_suffix	didi.cn	cn
+covered	domain_suffix	didipayment.com.cn	cn
 covered	domain_suffix	diditaxi.com.cn	cn
 covered	domain_suffix	dig.bdurl.net	bdurl.net
 covered	domain_suffix	digicert.cn	cn
@@ -1514,6 +1534,7 @@ covered	domain_suffix	drcnet.com.cn	cn
 covered	domain_suffix	drmcmm.baidu.com	baidu.com
 covered	domain_suffix	dtsbc.com.cn	cn
 covered	domain_suffix	dualstack-logs.amap.com	amap.com
+covered	domain_suffix	duiba.cn	cn
 covered	domain_suffix	duiba.com.cn	cn
 covered	domain_suffix	duiou.com.cn	cn
 covered	domain_suffix	duiwai.baidu.com	baidu.com
@@ -1662,6 +1683,7 @@ covered	domain_suffix	gamedog.cn	cn
 covered	domain_suffix	gamelook.com.cn	cn
 covered	domain_suffix	gamepack.cn	cn
 covered	domain_suffix	gaokao.cn	cn
+covered	domain_suffix	gaotu.cn	cn
 covered	domain_suffix	gatzs.com.cn	cn
 covered	domain_suffix	gcable.com.cn	cn
 covered	domain_suffix	gdctyiptv.cn	cn
@@ -1806,6 +1828,7 @@ covered	domain_suffix	hpplay.cn	cn
 covered	domain_suffix	hpstore.cn	cn
 covered	domain_suffix	hq-tracking.qq.com	qq.com
 covered	domain_suffix	hrsec.com.cn	cn
+covered	domain_suffix	hsbank.com.cn	cn
 covered	domain_suffix	hsbc.com.cn	cn
 covered	domain_suffix	hsbcinsurance.com.cn	cn
 covered	domain_suffix	hsbcqh.com.cn	cn
@@ -1982,27 +2005,4 @@ covered	domain_suffix	ipw.cn	cn
 covered	domain_suffix	iresearch.cn	cn
 covered	domain_suffix	is-cool.cn	cn
 covered	domain_suffix	is-cool.com.cn	cn
-covered	domain_suffix	iscas.ac.cn	cn
-covered	domain_suffix	isdspeed.qq.com	qq.com
-covered	domain_suffix	isigning.cn	cn
-covered	domain_suffix	isms-o.api.my7v.com	my7v.com
-covered	domain_suffix	istv.cn	cn
-covered	domain_suffix	itc.cn	cn
-covered	domain_suffix	itdog.cn	cn
-covered	domain_suffix	itellyou.cn	cn
-covered	domain_suffix	itunes-apple.cn	cn
-covered	domain_suffix	itunesapple.cn	cn
-covered	domain_suffix	itunesradio.cn	cn
-covered	domain_suffix	itunesradio.com.cn	cn
-covered	domain_suffix	ivolces.cn	cn
-covered	domain_suffix	ivwi3.cn	cn
-covered	domain_suffix	iwanad.baidu.com	baidu.com
-covered	domain_suffix	ixiaochuan.cn	cn
-covered	domain_suffix	izto.com.cn	cn
-covered	domain_suffix	ja.gamersky.com	gamersky.com
-covered	domain_suffix	ja1.gamersky.com	gamersky.com
-covered	domain_suffix	ja2.gamersky.com	gamersky.com
-covered	domain_suffix	jac.com.cn	cn
-covered	domain_suffix	japps.cn	cn
-covered	domain_suffix	jd-ex.cn	cn
-# ... 已截断: 共 3276 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)
+# ... 已截断: 共 3319 行, 仅保留前 2000 行 (完整清单见 report/.full/direct-domain.txt)

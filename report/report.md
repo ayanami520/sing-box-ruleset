@@ -7,13 +7,13 @@
 
 | 规则集 | 上游 | 本地 | 产物(B) | 原始条目 | 重复删除 | 覆盖删除 | 最终条目 | 与上次 |
 |---|---|---|---|---|---|---|---|---|
-| `ads` | 8 | 1 | 146618 | 20153 | 7024 | 265 | 12864 | +58 / -734 |
-| `ads-domain` | 派生(ads) | 0 | 146508 | 12842 | 0 | 0 | 12842 | +58 / -734 |
+| `ads` | 8 | 1 | 148453 | 20401 | 7319 | 226 | 12856 | +12 / -20 |
+| `ads-domain` | 派生(ads) | 0 | 148344 | 12834 | 0 | 0 | 12834 | +12 / -20 |
 | `ads-ip` | 派生(ads) | 0 | 125 | 22 | 0 | 0 | 22 | = 无变化 |
-| `ai` | 1 | 0 | 2692 | 258 | 0 | 0 | 258 | +1 / -0 |
-| `direct-domain` | 13 | 0 | 41472 | 10425 | 518 | 2786 | 7121 | +2 / -0 |
+| `ai` | 1 | 0 | 2692 | 258 | 0 | 0 | 258 | = 无变化 |
+| `direct-domain` | 13 | 0 | 41884 | 10574 | 519 | 2828 | 7227 | +106 / -0 |
 | `direct-ip` | 1 | 0 | 34328 | 8168 | 0 | 0 | 8168 | = 无变化 |
-| `google` | 1 | 0 | 7291 | 962 | 0 | 78 | 884 | +2 / -0 |
+| `google` | 1 | 0 | 7291 | 962 | 0 | 78 | 884 | = 无变化 |
 | `steam-cn` | 1 | 16 | 527 | 33 | 4 | 2 | 27 | = 无变化 |
 | `steam-proxy` | 0 | 38 | 460 | 38 | 0 | 0 | 38 | = 无变化 |
 | `tailscale` | 1 | 0 | 80 | 3 | 0 | 0 | 3 | = 无变化 |
@@ -29,11 +29,11 @@
 
 | 规则集 | domain | domain_suffix | domain_keyword | domain_regex | ip_cidr | 其它 | 判定 |
 |---|---|---|---|---|---|---|---|
-| `ads` | 145 | 12672 | 24 | 1 | 22 | 0 | ✅ |
-| `ads-domain` | 145 | 12672 | 24 | 1 | 0 | 0 | ✅ |
+| `ads` | 145 | 12664 | 24 | 1 | 22 | 0 | ✅ |
+| `ads-domain` | 145 | 12664 | 24 | 1 | 0 | 0 | ✅ |
 | `ads-ip` | 0 | 0 | 0 | 0 | 22 | 0 | ✅ |
 | `ai` | 55 | 202 | 0 | 1 | 0 | 0 | ✅ |
-| `direct-domain` | 530 | 6582 | 0 | 9 | 0 | 0 | ✅ |
+| `direct-domain` | 530 | 6688 | 0 | 9 | 0 | 0 | ✅ |
 | `direct-ip` | 0 | 0 | 0 | 0 | 8168 | 0 | ✅ |
 | `google` | 31 | 851 | 0 | 2 | 0 | 0 | ✅ |
 | `steam-cn` | 1 | 26 | 0 | 0 | 0 | 0 | ✅ |
@@ -58,11 +58,11 @@
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 8 / 1 |
-| 产物 | `dist/ads.srs` — 146618 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 20153 / 13129 / 12864 |
-| 删除: 上游重复 / 被覆盖 | 7024 / 265 |
-| 匹配器 | domain=145, domain_suffix=12672, domain_keyword=24, domain_regex=1, ip_cidr=22 |
-| 与上次提交对比 | +58 / -734 |
+| 产物 | `dist/ads.srs` — 148453 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 20401 / 13082 / 12856 |
+| 删除: 上游重复 / 被覆盖 | 7319 / 226 |
+| 匹配器 | domain=145, domain_suffix=12664, domain_keyword=24, domain_regex=1, ip_cidr=22 |
+| 与上次提交对比 | +12 / -20 |
 | 明细 | [`report/removed/ads.txt`](removed/ads.txt) |
 
 <details><summary>上游明细</summary>
@@ -70,7 +70,7 @@
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
 | `geosite-category-ads-all.srs` | 8178 B | 906 |
-| `adblocksingboxlite.srs` | 28954 B | 3571 |
+| `adblocksingboxlite.srs` | 30464 B | 3819 |
 | `category-social-media-!cn@ads.srs` | 276 B | 23 |
 | `category-social-media-cn@ads.srs` | 270 B | 26 |
 | `BanAD.srs` | 72023 B | 8911 |
@@ -81,34 +81,34 @@
 
 </details>
 
-与上次相比 **移除 734 条**（前 10 条，完整见明细文件）：
+与上次相比 **移除 20 条**（前 10 条，完整见明细文件）：
 
 ```
-domain_suffix	008k.com
-domain_suffix	0538ly.cn
-domain_suffix	063501.com
-domain_suffix	07353.com
-domain_suffix	0898fang.cn
-domain_suffix	1000uc.com
-domain_suffix	125jia.cn
-domain_suffix	14198.com
-domain_suffix	16612.cc
-domain_suffix	1tlm.cn
-```
-
-与上次相比 **新增 58 条**（前 10 条）：
-
-```
-domain	rtlog3-applog.fqnovel.com
-domain_suffix	2pogg4c.cn
-domain_suffix	ads.bestads.com
-domain_suffix	adsbygoogle.com
-domain_suffix	alsmdb.com
 domain_suffix	api.eagllwin.com
-domain_suffix	asdzxro.bond
-domain_suffix	bd.dhsz.cn
-domain_suffix	bisetsoliped.com
-domain_suffix	blossomfx.cn
+domain_suffix	bm.alimama.cn
+domain_suffix	bmvip.alimama.cn
+domain_suffix	cb.alimama.cn
+domain_suffix	cc.sys.intl.xiaomi.com
+domain_suffix	ccc.sys.intl.xiaomi.com
+domain_suffix	creative.eagllwin.com
+domain_suffix	datacollector-dra.dt.hicloud.com
+domain_suffix	gw6.push.mcp.weibo.cn
+domain_suffix	h5.eagllwin.com
+```
+
+与上次相比 **新增 12 条**（前 10 条）：
+
+```
+domain_suffix	aaxdetect.com
+domain_suffix	adbxb.com
+domain_suffix	advgalaxy.com
+domain_suffix	baihuwang.com
+domain_suffix	derbysoftsec.com
+domain_suffix	icws.jb51.net
+domain_suffix	mypagerank.net
+domain_suffix	onlinedown.net
+domain_suffix	ophoacit.com
+domain_suffix	rzvxcon.bond
 ```
 
 ### ai
@@ -120,7 +120,7 @@ domain_suffix	blossomfx.cn
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 258 / 258 / 258 |
 | 删除: 上游重复 / 被覆盖 | 0 / 0 |
 | 匹配器 | domain=55, domain_suffix=202, domain_keyword=0, domain_regex=1, ip_cidr=0 |
-| 与上次提交对比 | +1 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/ai.txt`](removed/ai.txt) |
 
 <details><summary>上游明细</summary>
@@ -131,34 +131,28 @@ domain_suffix	blossomfx.cn
 
 </details>
 
-与上次相比 **新增 1 条**（前 10 条）：
-
-```
-domain_suffix	workbuddy.ai
-```
-
 ### direct-domain
 
 | 项 | 值 |
 |---|---|
 | 上游数 / 本地条目 | 13 / 0 |
-| 产物 | `dist/direct-domain.srs` — 41472 B |
-| 条目: 原始 / 去重后 / 覆盖过滤后 | 10425 / 9907 / 7121 |
-| 删除: 上游重复 / 被覆盖 | 518 / 2786 |
-| 匹配器 | domain=530, domain_suffix=6582, domain_keyword=0, domain_regex=9, ip_cidr=0 |
-| 与上次提交对比 | +2 / -0 |
+| 产物 | `dist/direct-domain.srs` — 41884 B |
+| 条目: 原始 / 去重后 / 覆盖过滤后 | 10574 / 10055 / 7227 |
+| 删除: 上游重复 / 被覆盖 | 519 / 2828 |
+| 匹配器 | domain=530, domain_suffix=6688, domain_keyword=0, domain_regex=9, ip_cidr=0 |
+| 与上次提交对比 | +106 / -0 |
 | 明细 | [`report/removed/direct-domain.txt`](removed/direct-domain.txt) |
 
 <details><summary>上游明细</summary>
 
 | 上游 | 原始体积 | 条目 |
 |---|---|---|
-| `geosite-cn.srs` | 61493 B | 9764 |
+| `geosite-cn.srs` | 62095 B | 9912 |
 | `geosite-category-pt.srs` | 1156 B | 126 |
 | `geosite-category-game-platforms-download@cn.srs` | 428 B | 24 |
 | `115.srs` | 154 B | 14 |
 | `category-netdisk-cn.srs` | 675 B | 90 |
-| `category-social-media-cn.srs` | 864 B | 117 |
+| `category-social-media-cn.srs` | 852 B | 118 |
 | `category-speedtest@cn.srs` | 220 B | 18 |
 | `apple-cn.srs` | 1306 B | 165 |
 | `apple-music@cn.srs` | 129 B | 8 |
@@ -169,11 +163,19 @@ domain_suffix	workbuddy.ai
 
 </details>
 
-与上次相比 **新增 2 条**（前 10 条）：
+与上次相比 **新增 106 条**（前 10 条）：
 
 ```
-domain_suffix	effirst.com
-domain_suffix	ngarihealth.com
+domain_suffix	21wecan.com
+domain_suffix	263xmail.com
+domain_suffix	360che.com
+domain_suffix	5i5j.com
+domain_suffix	aibank.com
+domain_suffix	aidaxue.com
+domain_suffix	aifuwus.com
+domain_suffix	apusic.com
+domain_suffix	bestcem.com
+domain_suffix	bigdataxy.com
 ```
 
 ### direct-ip
@@ -205,7 +207,7 @@ domain_suffix	ngarihealth.com
 | 条目: 原始 / 去重后 / 覆盖过滤后 | 962 / 962 / 884 |
 | 删除: 上游重复 / 被覆盖 | 0 / 78 |
 | 匹配器 | domain=31, domain_suffix=851, domain_keyword=0, domain_regex=2, ip_cidr=0 |
-| 与上次提交对比 | +2 / -0 |
+| 与上次提交对比 | = 无变化 |
 | 明细 | [`report/removed/google.txt`](removed/google.txt) |
 
 <details><summary>上游明细</summary>
@@ -215,13 +217,6 @@ domain_suffix	ngarihealth.com
 | `geosite-google.srs` | 8004 B | 962 |
 
 </details>
-
-与上次相比 **新增 2 条**（前 10 条）：
-
-```
-domain_suffix	adsbygoogle.com
-domain_suffix	googlegroups.com
-```
 
 ### steam-cn
 
